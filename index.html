@@ -1,0 +1,3621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ÉLÉVÉ — Luxury Beauty Salon</title>
+<meta name="description" content="ÉLÉVÉ — Where beauty meets elegance. Premium hair, skincare, makeup and bridal services.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Outfit:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ivory: #F7F3EE;
+  --ivory-dark: #EDE7DF;
+  --champagne: #C4A574;
+  --champagne-light: #D4BC94;
+  --champagne-dark: #A88B5A;
+  --beige: #E8DFD3;
+  --beige-soft: #F0EAE2;
+  --charcoal: #2C2A28;
+  --charcoal-mid: #4A4642;
+  --charcoal-light: #6B6560;
+  --blush: #D4A5A5;
+  --blush-soft: #E8C9C9;
+  --nude: #C9B8A8;
+  --white: #FFFdf9;
+  --black: #1A1816;
+  --gold-gradient: linear-gradient(135deg, #C4A574 0%, #D4BC94 50%, #A88B5A 100%);
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --sans: 'Outfit', system-ui, sans-serif;
+  --shadow-sm: 0 2px 12px rgba(44,42,40,0.06);
+  --shadow-md: 0 8px 30px rgba(44,42,40,0.08);
+  --shadow-lg: 0 20px 60px rgba(44,42,40,0.12);
+  --shadow-gold: 0 8px 32px rgba(196,165,116,0.25);
+  --transition: cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --header-h: 80px;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body {
+  font-family: var(--sans);
+  background: var(--ivory);
+  color: var(--charcoal);
+  line-height: 1.7;
+  font-weight: 300;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; height: auto; display: block; object-fit: cover; }
+a { text-decoration: none; color: inherit; transition: all 0.35s var(--transition); }
+button { cursor: pointer; border: none; background: none; font-family: var(--sans); }
+ul, ol { list-style: none; }
+h1,h2,h3,h4,h5,h6 { font-family: var(--serif); font-weight: 400; line-height: 1.2; color: var(--charcoal); }
+::selection { background: var(--champagne); color: var(--white); }
+
+/* SCROLLBAR */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--ivory); }
+::-webkit-scrollbar-thumb { background: var(--champagne); border-radius: 3px; }
+
+/* UTILITY */
+.container { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 32px; }
+.container-wide { max-width: 1440px; margin: 0 auto; padding: 0 32px; }
+.container-narrow { max-width: 900px; margin: 0 auto; padding: 0 32px; }
+.section { padding: 120px 0; position: relative; }
+.section-sm { padding: 80px 0; }
+.label {
+  font-family: var(--sans);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--champagne-dark);
+  display: inline-block;
+  margin-bottom: 20px;
+}
+.heading-xl {
+  font-size: clamp(2.8rem, 6vw, 5rem);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+.heading-lg {
+  font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+  font-weight: 300;
+  letter-spacing: -0.01em;
+}
+.heading-md {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 400;
+}
+.heading-sm { font-size: 1.35rem; font-weight: 500; }
+.body-lg { font-size: 1.125rem; line-height: 1.8; color: var(--charcoal-mid); font-weight: 300; }
+.body-md { font-size: 1rem; line-height: 1.75; color: var(--charcoal-mid); }
+.body-sm { font-size: 0.875rem; line-height: 1.7; color: var(--charcoal-light); }
+.text-center { text-align: center; }
+.text-gold { color: var(--champagne-dark); }
+.divider {
+  width: 60px; height: 1px;
+  background: var(--champagne);
+  margin: 28px 0;
+}
+.divider-center { margin: 28px auto; }
+
+/* BUTTONS */
+.btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-family: var(--sans);
+  font-size: 12px; font-weight: 500;
+  letter-spacing: 0.18em; text-transform: uppercase;
+  padding: 16px 36px;
+  transition: all 0.4s var(--transition);
+  position: relative; overflow: hidden;
+  border: 1px solid transparent;
+}
+.btn-primary {
+  background: var(--charcoal); color: var(--ivory);
+}
+.btn-primary:hover {
+  background: var(--champagne-dark);
+  box-shadow: var(--shadow-gold);
+  transform: translateY(-2px);
+}
+.btn-gold {
+  background: var(--champagne); color: var(--white);
+}
+.btn-gold:hover {
+  background: var(--champagne-dark);
+  box-shadow: var(--shadow-gold);
+  transform: translateY(-2px);
+}
+.btn-outline {
+  background: transparent;
+  border-color: var(--charcoal);
+  color: var(--charcoal);
+}
+.btn-outline:hover {
+  background: var(--charcoal);
+  color: var(--ivory);
+  transform: translateY(-2px);
+}
+.btn-outline-light {
+  background: transparent;
+  border-color: rgba(255,253,249,0.6);
+  color: var(--white);
+}
+.btn-outline-light:hover {
+  background: var(--white);
+  color: var(--charcoal);
+  border-color: var(--white);
+}
+.btn-outline-gold {
+  background: transparent;
+  border-color: var(--champagne);
+  color: var(--champagne-dark);
+}
+.btn-outline-gold:hover {
+  background: var(--champagne);
+  color: var(--white);
+}
+.btn-sm { padding: 12px 24px; font-size: 11px; }
+.btn-lg { padding: 20px 48px; font-size: 13px; }
+.btn svg { width: 16px; height: 16px; transition: transform 0.3s; }
+.btn:hover svg { transform: translateX(4px); }
+
+/* HEADER */
+.header {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+  height: var(--header-h);
+  display: flex; align-items: center;
+  transition: all 0.4s var(--transition);
+  background: transparent;
+}
+.header.scrolled {
+  height: 64px;
+  background: rgba(247,243,238,0.92);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  box-shadow: 0 1px 0 rgba(196,165,116,0.15), var(--shadow-sm);
+}
+.header-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  width: 100%; max-width: 1440px; margin: 0 auto; padding: 0 40px;
+}
+.logo {
+  font-family: var(--serif);
+  font-size: 1.75rem; font-weight: 500;
+  letter-spacing: 0.12em; color: var(--charcoal);
+  position: relative;
+}
+.logo span { color: var(--champagne-dark); }
+.header.scrolled .logo { font-size: 1.5rem; }
+.nav { display: flex; align-items: center; gap: 36px; }
+.nav-link {
+  font-size: 12px; font-weight: 400;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--charcoal-mid);
+  position: relative; padding: 4px 0;
+}
+.nav-link::after {
+  content: ''; position: absolute;
+  bottom: 0; left: 0; width: 0; height: 1px;
+  background: var(--champagne);
+  transition: width 0.35s var(--transition);
+}
+.nav-link:hover, .nav-link.active { color: var(--charcoal); }
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+.header-actions { display: flex; align-items: center; gap: 16px; }
+.mobile-toggle {
+  display: none; flex-direction: column; gap: 6px;
+  width: 28px; padding: 4px 0; z-index: 1001;
+}
+.mobile-toggle span {
+  display: block; height: 1.5px; background: var(--charcoal);
+  transition: all 0.3s var(--transition);
+}
+.mobile-toggle.open span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+.mobile-toggle.open span:nth-child(2) { opacity: 0; }
+.mobile-toggle.open span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
+
+/* MOBILE NAV */
+.mobile-nav {
+  position: fixed; top: 0; right: -100%; width: 100%; height: 100vh;
+  background: var(--ivory); z-index: 999;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 28px; transition: right 0.5s var(--transition);
+}
+.mobile-nav.open { right: 0; }
+.mobile-nav .nav-link { font-size: 1.5rem; font-family: var(--serif); letter-spacing: 0.08em; text-transform: none; }
+
+/* PAGES */
+.page { display: none; opacity: 0; transition: opacity 0.5s ease; }
+.page.active { display: block; opacity: 1; animation: fadeIn 0.6s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+
+/* HERO COMMON */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  background-size: cover; background-position: center;
+}
+.hero-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(160deg, rgba(26,24,22,0.45) 0%, rgba(44,42,40,0.35) 40%, rgba(26,24,22,0.55) 100%);
+}
+.hero-content {
+  position: relative; z-index: 2;
+  text-align: center; color: var(--white);
+  max-width: 800px; padding: 0 32px;
+  padding-top: var(--header-h);
+}
+.hero-content .label { color: var(--champagne-light); }
+.hero-content h1 {
+  color: var(--white); margin-bottom: 24px;
+  font-weight: 300;
+}
+.hero-content p {
+  font-size: 1.15rem; font-weight: 300;
+  color: rgba(255,253,249,0.85); margin-bottom: 40px;
+  max-width: 540px; margin-left: auto; margin-right: auto;
+  line-height: 1.8;
+}
+.hero-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+.scroll-indicator {
+  position: absolute; bottom: 40px; left: 50%; transform: translateX(-50%);
+  z-index: 2; display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,253,249,0.7); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  animation: bounce 2.5s infinite;
+}
+.scroll-indicator .line {
+  width: 1px; height: 40px;
+  background: linear-gradient(to bottom, var(--champagne), transparent);
+}
+@keyframes bounce {
+  0%, 100% { transform: translateX(-50%) translateY(0); }
+  50% { transform: translateX(-50%) translateY(8px); }
+}
+
+/* PAGE HERO (inner pages) */
+.page-hero {
+  min-height: 60vh; display: flex; align-items: flex-end;
+  position: relative; overflow: hidden;
+  background-size: cover; background-position: center;
+  padding-bottom: 80px;
+}
+.page-hero .hero-overlay {
+  background: linear-gradient(to top, rgba(26,24,22,0.7) 0%, rgba(44,42,40,0.3) 60%, rgba(26,24,22,0.2) 100%);
+}
+.page-hero .hero-content {
+  text-align: left; max-width: 1280px; margin: 0 auto; width: 100%;
+  padding: 0 40px; padding-top: calc(var(--header-h) + 60px);
+}
+
+/* SPLIT SECTION */
+.split {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 0; min-height: 600px; align-items: stretch;
+}
+.split-img {
+  position: relative; overflow: hidden; min-height: 500px;
+}
+.split-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 1.2s var(--transition);
+}
+.split:hover .split-img img { transform: scale(1.04); }
+.split-content {
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 80px 70px; background: var(--white);
+}
+.split-content.beige { background: var(--beige-soft); }
+.split-reverse .split-img { order: 2; }
+.split-reverse .split-content { order: 1; }
+
+/* CARDS */
+.card-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+}
+.card-grid-4 { grid-template-columns: repeat(4, 1fr); }
+.card-grid-2 { grid-template-columns: repeat(2, 1fr); }
+.service-card {
+  background: var(--white);
+  overflow: hidden; position: relative;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.5s var(--transition);
+  group: true;
+}
+.service-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-6px);
+}
+.service-card-img {
+  height: 280px; overflow: hidden; position: relative;
+}
+.service-card-img img {
+  width: 100%; height: 100%;
+  transition: transform 0.8s var(--transition);
+}
+.service-card:hover .service-card-img img { transform: scale(1.08); }
+.service-card-body { padding: 32px 28px; }
+.service-card-body h3 {
+  font-size: 1.5rem; margin-bottom: 12px;
+  transition: color 0.3s;
+}
+.service-card:hover .service-card-body h3 { color: var(--champagne-dark); }
+.service-card-body p { margin-bottom: 20px; font-size: 0.9rem; color: var(--charcoal-light); }
+
+/* EXPERIENCE FEATURES */
+.exp-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px;
+}
+.exp-item { text-align: center; padding: 20px; }
+.exp-icon {
+  width: 64px; height: 64px; margin: 0 auto 24px;
+  border: 1px solid var(--champagne);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.4s var(--transition);
+}
+.exp-item:hover .exp-icon {
+  background: var(--champagne);
+  box-shadow: var(--shadow-gold);
+}
+.exp-icon svg {
+  width: 28px; height: 28px; stroke: var(--champagne-dark);
+  transition: stroke 0.4s;
+}
+.exp-item:hover .exp-icon svg { stroke: var(--white); }
+.exp-item h4 { font-size: 1.25rem; margin-bottom: 10px; }
+.exp-item p { font-size: 0.875rem; color: var(--charcoal-light); }
+
+/* BEFORE AFTER */
+.ba-tabs {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 48px; flex-wrap: wrap;
+}
+.ba-tab {
+  padding: 10px 28px; font-size: 12px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--charcoal-light);
+  border: 1px solid transparent; transition: all 0.3s;
+}
+.ba-tab.active, .ba-tab:hover {
+  border-color: var(--champagne); color: var(--champagne-dark);
+}
+.ba-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px;
+}
+.ba-item {
+  position: relative; overflow: hidden; aspect-ratio: 4/3;
+  box-shadow: var(--shadow-md);
+}
+.ba-item img { width: 100%; height: 100%; }
+.ba-label {
+  position: absolute; bottom: 16px; left: 16px;
+  background: rgba(26,24,22,0.7); color: var(--white);
+  padding: 6px 16px; font-size: 10px; letter-spacing: 0.15em;
+  text-transform: uppercase; backdrop-filter: blur(8px);
+}
+.ba-label.right { left: auto; right: 16px; }
+
+/* TEAM */
+.team-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;
+}
+.team-card { text-align: center; }
+.team-img {
+  aspect-ratio: 3/4; overflow: hidden; margin-bottom: 24px;
+  position: relative;
+}
+.team-img img {
+  width: 100%; height: 100%;
+  transition: transform 0.8s var(--transition); filter: brightness(0.95);
+}
+.team-card:hover .team-img img { transform: scale(1.05); filter: brightness(1); }
+.team-img::after {
+  content: ''; position: absolute; inset: 0;
+  border: 1px solid transparent; transition: border-color 0.4s;
+  pointer-events: none;
+}
+.team-card:hover .team-img::after { border-color: var(--champagne); }
+.team-card h4 { font-size: 1.35rem; margin-bottom: 4px; }
+.team-card .specialty {
+  font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--champagne-dark); margin-bottom: 8px;
+}
+.team-card .exp-years { font-size: 0.85rem; color: var(--charcoal-light); }
+
+/* TESTIMONIALS */
+.testimonial-slider {
+  position: relative; overflow: hidden;
+}
+.testimonial-track {
+  display: flex; transition: transform 0.6s var(--transition);
+}
+.testimonial-slide {
+  min-width: 100%; padding: 0 20px;
+}
+.testimonial-card {
+  background: var(--white); padding: 60px 50px;
+  max-width: 800px; margin: 0 auto; text-align: center;
+  box-shadow: var(--shadow-md); position: relative;
+}
+.testimonial-card::before {
+  content: '"';
+  font-family: var(--serif); font-size: 6rem;
+  color: var(--champagne); opacity: 0.3;
+  position: absolute; top: 20px; left: 40px; line-height: 1;
+}
+.stars { color: var(--champagne); letter-spacing: 4px; margin-bottom: 24px; font-size: 14px; }
+.testimonial-text {
+  font-family: var(--serif); font-size: 1.4rem; font-style: italic;
+  line-height: 1.7; color: var(--charcoal); margin-bottom: 32px;
+}
+.testimonial-author { font-weight: 500; font-size: 14px; letter-spacing: 0.08em; }
+.testimonial-author span { display: block; font-weight: 300; font-size: 12px; color: var(--charcoal-light); margin-top: 4px; letter-spacing: 0.05em; }
+.slider-nav {
+  display: flex; justify-content: center; gap: 12px; margin-top: 40px;
+}
+.slider-dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--beige); border: none; transition: all 0.3s; cursor: pointer;
+}
+.slider-dot.active { background: var(--champagne); width: 28px; border-radius: 4px; }
+
+/* PACKAGES */
+.pkg-grid {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;
+}
+.pkg-card {
+  background: var(--white); padding: 48px 36px;
+  border: 1px solid var(--beige); text-align: center;
+  transition: all 0.5s var(--transition); position: relative;
+}
+.pkg-card.featured {
+  border-color: var(--champagne);
+  box-shadow: var(--shadow-gold);
+}
+.pkg-card.featured::before {
+  content: 'Most Popular';
+  position: absolute; top: -12px; left: 50%; transform: translateX(-50%);
+  background: var(--champagne); color: var(--white);
+  padding: 4px 20px; font-size: 10px; letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+.pkg-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
+.pkg-card h3 { font-size: 1.5rem; margin-bottom: 8px; }
+.pkg-price {
+  font-family: var(--serif); font-size: 2.8rem; color: var(--champagne-dark);
+  margin: 20px 0; font-weight: 300;
+}
+.pkg-price span { font-size: 1rem; color: var(--charcoal-light); }
+.pkg-features { margin: 28px 0; text-align: left; }
+.pkg-features li {
+  padding: 10px 0; font-size: 0.9rem; color: var(--charcoal-mid);
+  border-bottom: 1px solid var(--beige-soft);
+  display: flex; align-items: center; gap: 10px;
+}
+.pkg-features li::before {
+  content: ''; width: 6px; height: 6px;
+  background: var(--champagne); border-radius: 50%; flex-shrink: 0;
+}
+
+/* CTA SECTION */
+.cta-section {
+  min-height: 500px; display: flex; align-items: center; justify-content: center;
+  position: relative; overflow: hidden;
+  background-size: cover; background-position: center;
+  text-align: center; color: var(--white);
+}
+.cta-section .hero-overlay {
+  background: linear-gradient(135deg, rgba(26,24,22,0.7), rgba(44,42,40,0.55));
+}
+.cta-content { position: relative; z-index: 2; padding: 80px 32px; max-width: 700px; }
+.cta-content h2 { color: var(--white); margin-bottom: 20px; }
+.cta-content p { color: rgba(255,253,249,0.8); margin-bottom: 36px; font-size: 1.1rem; }
+.cta-meta {
+  display: flex; justify-content: center; gap: 48px; margin-top: 48px;
+  flex-wrap: wrap;
+}
+.cta-meta-item { text-align: center; }
+.cta-meta-item .meta-label {
+  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--champagne-light); margin-bottom: 6px;
+}
+.cta-meta-item .meta-value { font-size: 0.95rem; color: rgba(255,253,249,0.9); }
+
+/* FOOTER */
+.footer {
+  background: var(--charcoal); color: rgba(255,253,249,0.7);
+  padding: 100px 0 0;
+}
+.footer-grid {
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 60px;
+  padding-bottom: 60px; border-bottom: 1px solid rgba(255,253,249,0.08);
+}
+.footer-brand .logo { color: var(--white); margin-bottom: 20px; display: inline-block; }
+.footer-brand p { font-size: 0.9rem; line-height: 1.8; max-width: 300px; margin-bottom: 28px; }
+.footer-social { display: flex; gap: 12px; }
+.footer-social a {
+  width: 40px; height: 40px; border: 1px solid rgba(255,253,249,0.15);
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.3s;
+}
+.footer-social a:hover { border-color: var(--champagne); background: var(--champagne); }
+.footer-social svg { width: 16px; height: 16px; fill: rgba(255,253,249,0.7); }
+.footer-social a:hover svg { fill: var(--white); }
+.footer h5 {
+  color: var(--white); font-family: var(--sans); font-size: 12px;
+  letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500;
+  margin-bottom: 28px;
+}
+.footer-links li { margin-bottom: 12px; }
+.footer-links a {
+  font-size: 0.9rem; color: rgba(255,253,249,0.55);
+}
+.footer-links a:hover { color: var(--champagne-light); }
+.footer-contact p {
+  font-size: 0.9rem; margin-bottom: 12px;
+  display: flex; align-items: flex-start; gap: 10px;
+}
+.footer-newsletter { margin-top: 20px; }
+.footer-newsletter input {
+  width: 100%; padding: 14px 18px; background: rgba(255,253,249,0.06);
+  border: 1px solid rgba(255,253,249,0.12); color: var(--white);
+  font-family: var(--sans); font-size: 0.9rem; margin-bottom: 12px;
+  outline: none; transition: border-color 0.3s;
+}
+.footer-newsletter input:focus { border-color: var(--champagne); }
+.footer-newsletter input::placeholder { color: rgba(255,253,249,0.35); }
+.footer-bottom {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 28px 0; flex-wrap: wrap; gap: 16px;
+}
+.footer-bottom p { font-size: 0.8rem; color: rgba(255,253,249,0.35); }
+.footer-legal { display: flex; gap: 24px; }
+.footer-legal a { font-size: 0.8rem; color: rgba(255,253,249,0.35); }
+.footer-legal a:hover { color: var(--champagne-light); }
+
+/* PRICING TABLE */
+.pricing-table { width: 100%; border-collapse: collapse; }
+.pricing-table th {
+  text-align: left; padding: 16px 20px;
+  font-family: var(--sans); font-size: 11px; font-weight: 500;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--champagne-dark); border-bottom: 2px solid var(--champagne);
+}
+.pricing-table td {
+  padding: 18px 20px; border-bottom: 1px solid var(--beige);
+  font-size: 0.95rem; color: var(--charcoal-mid);
+}
+.pricing-table tr:hover td { background: var(--beige-soft); }
+.pricing-table .price {
+  font-family: var(--serif); font-size: 1.15rem;
+  color: var(--charcoal); font-weight: 500;
+}
+.pricing-table .duration { color: var(--charcoal-light); font-size: 0.85rem; }
+
+/* GALLERY */
+.gallery-filters {
+  display: flex; justify-content: center; gap: 8px; margin-bottom: 48px; flex-wrap: wrap;
+}
+.filter-btn {
+  padding: 10px 24px; font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--charcoal-light);
+  border: 1px solid transparent; transition: all 0.3s; cursor: pointer;
+}
+.filter-btn.active, .filter-btn:hover {
+  border-color: var(--champagne); color: var(--champagne-dark);
+}
+.masonry {
+  columns: 3; column-gap: 20px;
+}
+.masonry-item {
+  break-inside: avoid; margin-bottom: 20px;
+  overflow: hidden; position: relative; cursor: pointer;
+}
+.masonry-item img {
+  width: 100%; transition: transform 0.7s var(--transition);
+}
+.masonry-item:hover img { transform: scale(1.05); }
+.masonry-item .overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(26,24,22,0.6), transparent);
+  opacity: 0; transition: opacity 0.4s;
+  display: flex; align-items: flex-end; padding: 24px;
+}
+.masonry-item:hover .overlay { opacity: 1; }
+.masonry-item .overlay span {
+  color: var(--white); font-size: 13px; letter-spacing: 0.1em;
+}
+
+/* BLOG CARDS */
+.blog-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px;
+}
+.blog-card {
+  background: var(--white); overflow: hidden;
+  box-shadow: var(--shadow-sm); transition: all 0.5s var(--transition);
+}
+.blog-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-4px); }
+.blog-card-img { height: 240px; overflow: hidden; }
+.blog-card-img img {
+  width: 100%; height: 100%;
+  transition: transform 0.7s var(--transition);
+}
+.blog-card:hover .blog-card-img img { transform: scale(1.06); }
+.blog-card-body { padding: 28px; }
+.blog-meta {
+  display: flex; gap: 16px; margin-bottom: 12px;
+  font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--champagne-dark);
+}
+.blog-card h3 {
+  font-size: 1.35rem; margin-bottom: 12px; line-height: 1.35;
+  transition: color 0.3s;
+}
+.blog-card:hover h3 { color: var(--champagne-dark); }
+.blog-card p { font-size: 0.9rem; color: var(--charcoal-light); margin-bottom: 16px; }
+
+/* FORMS */
+.form-group { margin-bottom: 24px; }
+.form-group label {
+  display: block; font-size: 11px; letter-spacing: 0.15em;
+  text-transform: uppercase; color: var(--charcoal-mid);
+  margin-bottom: 8px; font-weight: 500;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%; padding: 14px 18px;
+  border: 1px solid var(--beige); background: var(--white);
+  font-family: var(--sans); font-size: 0.95rem; color: var(--charcoal);
+  outline: none; transition: border-color 0.3s;
+  appearance: none; -webkit-appearance: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--champagne);
+}
+.form-group textarea { resize: vertical; min-height: 120px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+
+/* BOOKING */
+.booking-steps {
+  display: flex; justify-content: center; gap: 0; margin-bottom: 60px;
+  max-width: 700px; margin-left: auto; margin-right: auto;
+}
+.booking-step {
+  flex: 1; text-align: center; position: relative;
+  font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--charcoal-light); padding-top: 36px;
+}
+.booking-step::before {
+  content: attr(data-step); position: absolute; top: 0; left: 50%;
+  transform: translateX(-50%);
+  width: 28px; height: 28px; border-radius: 50%;
+  border: 1px solid var(--beige); display: flex; align-items: center;
+  justify-content: center; font-size: 12px; background: var(--white);
+  transition: all 0.3s;
+}
+.booking-step.active { color: var(--champagne-dark); }
+.booking-step.active::before {
+  background: var(--champagne); border-color: var(--champagne); color: var(--white);
+}
+.booking-step.done::before {
+  background: var(--champagne-dark); border-color: var(--champagne-dark); color: var(--white);
+  content: '✓';
+}
+.booking-step:not(:last-child)::after {
+  content: ''; position: absolute; top: 14px; left: calc(50% + 20px);
+  width: calc(100% - 40px); height: 1px; background: var(--beige);
+}
+.booking-panel {
+  max-width: 700px; margin: 0 auto;
+  background: var(--white); padding: 48px; box-shadow: var(--shadow-md);
+}
+.service-select-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+}
+.service-option {
+  padding: 20px; border: 1px solid var(--beige); cursor: pointer;
+  transition: all 0.3s; text-align: left;
+}
+.service-option:hover, .service-option.selected {
+  border-color: var(--champagne); background: var(--beige-soft);
+}
+.service-option h4 { font-size: 1.1rem; margin-bottom: 4px; }
+.service-option p { font-size: 0.8rem; color: var(--charcoal-light); }
+.time-slots {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+}
+.time-slot {
+  padding: 12px; text-align: center; border: 1px solid var(--beige);
+  font-size: 0.9rem; cursor: pointer; transition: all 0.3s;
+}
+.time-slot:hover, .time-slot.selected {
+  border-color: var(--champagne); background: var(--champagne); color: var(--white);
+}
+.time-slot.disabled { opacity: 0.35; pointer-events: none; }
+
+/* VALUES / MISSION */
+.values-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px;
+}
+.value-card {
+  padding: 48px 36px; background: var(--white);
+  border-top: 2px solid var(--champagne);
+  box-shadow: var(--shadow-sm); transition: all 0.4s;
+}
+.value-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.value-num {
+  font-family: var(--serif); font-size: 3rem; color: var(--champagne);
+  opacity: 0.4; margin-bottom: 16px; line-height: 1;
+}
+.value-card h3 { font-size: 1.4rem; margin-bottom: 12px; }
+
+/* FAQ */
+.faq-list { max-width: 800px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid var(--beige); padding: 0;
+}
+.faq-q {
+  width: 100%; text-align: left; padding: 24px 0;
+  font-family: var(--serif); font-size: 1.25rem;
+  color: var(--charcoal); display: flex; justify-content: space-between;
+  align-items: center; cursor: pointer; background: none; border: none;
+}
+.faq-q span {
+  width: 24px; height: 24px; display: flex; align-items: center; justify-content: center;
+  font-size: 1.5rem; color: var(--champagne); transition: transform 0.3s; flex-shrink: 0;
+}
+.faq-item.open .faq-q span { transform: rotate(45deg); }
+.faq-a {
+  max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s;
+  font-size: 0.95rem; color: var(--charcoal-light); line-height: 1.8;
+}
+.faq-item.open .faq-a { max-height: 300px; padding-bottom: 24px; }
+
+/* CONTACT INFO CARDS */
+.contact-cards {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px;
+}
+.contact-card {
+  background: var(--white); padding: 48px 36px; text-align: center;
+  box-shadow: var(--shadow-sm); transition: all 0.4s;
+}
+.contact-card:hover { box-shadow: var(--shadow-md); transform: translateY(-4px); }
+.contact-card-icon {
+  width: 56px; height: 56px; margin: 0 auto 24px;
+  border: 1px solid var(--champagne);
+  display: flex; align-items: center; justify-content: center;
+}
+.contact-card-icon svg { width: 24px; height: 24px; stroke: var(--champagne-dark); }
+.contact-card h4 { font-size: 1.25rem; margin-bottom: 12px; }
+.contact-card p { font-size: 0.9rem; color: var(--charcoal-light); }
+
+/* MAP */
+.map-container {
+  height: 450px; background: var(--beige);
+  position: relative; overflow: hidden;
+}
+.map-container iframe { width: 100%; height: 100%; border: 0; filter: grayscale(30%) contrast(0.95); }
+
+/* HOURS TABLE */
+.hours-table { width: 100%; max-width: 500px; margin: 0 auto; }
+.hours-table tr td {
+  padding: 14px 0; border-bottom: 1px solid var(--beige);
+  font-size: 0.95rem;
+}
+.hours-table tr td:last-child { text-align: right; color: var(--charcoal-mid); }
+.hours-table tr td:first-child { font-weight: 500; color: var(--charcoal); }
+
+/* RATING OVERVIEW */
+.rating-overview {
+  display: flex; align-items: center; justify-content: center; gap: 60px;
+  flex-wrap: wrap;
+}
+.rating-big {
+  text-align: center;
+}
+.rating-big .num {
+  font-family: var(--serif); font-size: 5rem; color: var(--champagne-dark);
+  line-height: 1; font-weight: 300;
+}
+.rating-big .stars { font-size: 18px; margin: 8px 0; }
+.rating-bars { flex: 1; max-width: 400px; }
+.rating-bar-row {
+  display: flex; align-items: center; gap: 12px; margin-bottom: 10px;
+  font-size: 0.85rem; color: var(--charcoal-light);
+}
+.rating-bar-track {
+  flex: 1; height: 4px; background: var(--beige); border-radius: 2px; overflow: hidden;
+}
+.rating-bar-fill {
+  height: 100%; background: var(--champagne); border-radius: 2px;
+}
+
+/* ASYMMETRIC LAYOUT */
+.asym-grid {
+  display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center;
+}
+.asym-grid-rev { grid-template-columns: 0.8fr 1.2fr; }
+
+/* OVERLAP IMAGES */
+.overlap-imgs {
+  position: relative; height: 560px;
+}
+.overlap-imgs .img-main {
+  position: absolute; top: 0; left: 0; width: 70%; height: 80%;
+  box-shadow: var(--shadow-lg);
+}
+.overlap-imgs .img-sec {
+  position: absolute; bottom: 0; right: 0; width: 50%; height: 55%;
+  box-shadow: var(--shadow-lg); border: 6px solid var(--ivory);
+}
+.overlap-imgs img { width: 100%; height: 100%; }
+
+/* PROCESS STEPS */
+.process-steps {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 0;
+  counter-reset: step;
+}
+.process-step {
+  padding: 40px 32px; position: relative; text-align: center;
+  border-right: 1px solid var(--beige);
+}
+.process-step:last-child { border-right: none; }
+.process-step::before {
+  counter-increment: step;
+  content: '0' counter(step);
+  font-family: var(--serif); font-size: 2.5rem;
+  color: var(--champagne); opacity: 0.5; display: block; margin-bottom: 16px;
+}
+.process-step h4 { font-size: 1.15rem; margin-bottom: 10px; }
+.process-step p { font-size: 0.85rem; color: var(--charcoal-light); }
+
+/* BENEFITS LIST */
+.benefits-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+}
+.benefit-item {
+  display: flex; gap: 16px; align-items: flex-start;
+  padding: 24px; background: var(--white); box-shadow: var(--shadow-sm);
+}
+.benefit-check {
+  width: 28px; height: 28px; flex-shrink: 0;
+  background: var(--champagne); color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 14px;
+}
+.benefit-item h4 { font-size: 1.05rem; margin-bottom: 4px; }
+.benefit-item p { font-size: 0.85rem; color: var(--charcoal-light); }
+
+/* INCLUDED LIST */
+.included-list li {
+  padding: 16px 0; border-bottom: 1px solid var(--beige);
+  display: flex; align-items: center; gap: 16px;
+  font-size: 1rem; color: var(--charcoal-mid);
+}
+.included-list li::before {
+  content: ''; width: 8px; height: 8px;
+  border: 1.5px solid var(--champagne); flex-shrink: 0;
+}
+
+/* STATS */
+.stats-row {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px;
+  text-align: center;
+}
+.stat-item .stat-num {
+  font-family: var(--serif); font-size: 3.5rem; color: var(--champagne-dark);
+  font-weight: 300; line-height: 1; margin-bottom: 8px;
+}
+.stat-item .stat-label {
+  font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--charcoal-light);
+}
+
+/* BG VARIANTS */
+.bg-white { background: var(--white); }
+.bg-ivory { background: var(--ivory); }
+.bg-beige { background: var(--beige-soft); }
+.bg-charcoal { background: var(--charcoal); color: var(--white); }
+.bg-charcoal h2, .bg-charcoal h3, .bg-charcoal h4 { color: var(--white); }
+.bg-champagne-soft { background: linear-gradient(180deg, var(--ivory) 0%, var(--beige-soft) 100%); }
+
+/* REVEAL ANIMATIONS */
+.reveal {
+  opacity: 0; transform: translateY(40px);
+  transition: opacity 0.8s var(--transition), transform 0.8s var(--transition);
+}
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+.reveal-delay-4 { transition-delay: 0.4s; }
+
+/* STICKY MOBILE CTA */
+.mobile-cta {
+  display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 900;
+  background: var(--charcoal); padding: 14px 20px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+}
+.mobile-cta .btn { width: 100%; justify-content: center; }
+
+/* SPECIALIST SELECT */
+.specialist-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+}
+.specialist-option {
+  padding: 20px; border: 1px solid var(--beige); text-align: center;
+  cursor: pointer; transition: all 0.3s;
+}
+.specialist-option:hover, .specialist-option.selected {
+  border-color: var(--champagne); background: var(--beige-soft);
+}
+.specialist-option img {
+  width: 72px; height: 72px; border-radius: 50%; margin: 0 auto 12px;
+  object-fit: cover;
+}
+.specialist-option h4 { font-size: 1rem; margin-bottom: 2px; }
+.specialist-option p { font-size: 0.75rem; color: var(--charcoal-light); }
+
+/* CONFIRMATION */
+.confirm-box {
+  text-align: center; padding: 60px 40px;
+}
+.confirm-icon {
+  width: 80px; height: 80px; margin: 0 auto 28px;
+  border: 2px solid var(--champagne); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2rem; color: var(--champagne-dark);
+}
+.summary-rows { text-align: left; max-width: 400px; margin: 32px auto; }
+.summary-row {
+  display: flex; justify-content: space-between; padding: 12px 0;
+  border-bottom: 1px solid var(--beige); font-size: 0.95rem;
+}
+.summary-row .label-s { color: var(--charcoal-light); }
+.summary-row .value-s { font-weight: 500; color: var(--charcoal); }
+
+/* FEATURED ARTICLE */
+.featured-article {
+  display: grid; grid-template-columns: 1.4fr 1fr; gap: 0;
+  background: var(--white); box-shadow: var(--shadow-md); overflow: hidden;
+}
+.featured-article-img { min-height: 480px; }
+.featured-article-img img { width: 100%; height: 100%; }
+.featured-article-body {
+  padding: 60px 50px; display: flex; flex-direction: column; justify-content: center;
+}
+
+/* EDITORIAL QUOTE */
+.editorial-quote {
+  max-width: 800px; margin: 0 auto; text-align: center; padding: 40px 0;
+}
+.editorial-quote blockquote {
+  font-family: var(--serif); font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-style: italic; line-height: 1.6; color: var(--charcoal);
+  margin-bottom: 24px;
+}
+.editorial-quote cite {
+  font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  color: var(--champagne-dark); font-style: normal;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .card-grid { grid-template-columns: repeat(2, 1fr); }
+  .card-grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .pkg-grid { grid-template-columns: repeat(2, 1fr); }
+  .team-grid { grid-template-columns: repeat(2, 1fr); }
+  .exp-grid { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
+  .process-steps { grid-template-columns: repeat(2, 1fr); }
+  .process-step:nth-child(2) { border-right: none; }
+  .stats-row { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+  .values-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+}
+@media (max-width: 900px) {
+  .nav { display: none; }
+  .mobile-toggle { display: flex; }
+  .header-actions .btn { display: none; }
+  .split { grid-template-columns: 1fr; }
+  .split-reverse .split-img { order: 0; }
+  .split-reverse .split-content { order: 0; }
+  .split-content { padding: 60px 32px; }
+  .split-img { min-height: 350px; }
+  .asym-grid, .asym-grid-rev { grid-template-columns: 1fr; }
+  .overlap-imgs { height: 400px; }
+  .featured-article { grid-template-columns: 1fr; }
+  .featured-article-img { min-height: 300px; }
+  .contact-cards { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+  .masonry { columns: 2; }
+  .ba-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+  .specialist-grid { grid-template-columns: 1fr 1fr; }
+  .service-select-grid { grid-template-columns: 1fr; }
+  .time-slots { grid-template-columns: repeat(3, 1fr); }
+  .mobile-cta { display: block; }
+  .section { padding: 80px 0; }
+  .rating-overview { gap: 32px; }
+}
+@media (max-width: 600px) {
+  .container, .container-wide { padding: 0 20px; }
+  .header-inner { padding: 0 20px; }
+  .card-grid, .card-grid-4, .card-grid-2 { grid-template-columns: 1fr; }
+  .pkg-grid { grid-template-columns: 1fr; max-width: 400px; margin: 0 auto; }
+  .team-grid { grid-template-columns: 1fr; max-width: 320px; margin: 0 auto; }
+  .exp-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+  .footer-bottom { flex-direction: column; text-align: center; }
+  .masonry { columns: 1; }
+  .process-steps { grid-template-columns: 1fr; }
+  .process-step { border-right: none; border-bottom: 1px solid var(--beige); }
+  .stats-row { grid-template-columns: 1fr 1fr; }
+  .benefits-grid { grid-template-columns: 1fr; }
+  .hero-btns { flex-direction: column; align-items: center; }
+  .btn { width: 100%; max-width: 280px; justify-content: center; }
+  .booking-panel { padding: 28px 20px; }
+  .booking-steps { gap: 0; }
+  .booking-step { font-size: 9px; }
+  .testimonial-card { padding: 40px 24px; }
+  .testimonial-text { font-size: 1.15rem; }
+  .cta-meta { gap: 24px; }
+  .page-hero { min-height: 50vh; padding-bottom: 48px; }
+  .specialist-grid { grid-template-columns: 1fr; }
+  .time-slots { grid-template-columns: repeat(2, 1fr); }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <div class="header-inner">
+    <a href="#" class="logo" data-page="home">ÉLÉ<span>VÉ</span></a>
+    <nav class="nav" id="nav">
+      <a href="#" class="nav-link active" data-page="home">Home</a>
+      <a href="#" class="nav-link" data-page="about">About</a>
+      <a href="#" class="nav-link" data-page="services">Services</a>
+      <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+      <a href="#" class="nav-link" data-page="team">Team</a>
+      <a href="#" class="nav-link" data-page="pricing">Pricing</a>
+      <a href="#" class="nav-link" data-page="blog">Journal</a>
+      <a href="#" class="nav-link" data-page="contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn btn-primary btn-sm" data-page="booking">Book Appointment</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <a href="#" class="nav-link" data-page="home">Home</a>
+  <a href="#" class="nav-link" data-page="about">About</a>
+  <a href="#" class="nav-link" data-page="services">Services</a>
+  <a href="#" class="nav-link" data-page="gallery">Gallery</a>
+  <a href="#" class="nav-link" data-page="team">Team</a>
+  <a href="#" class="nav-link" data-page="pricing">Pricing</a>
+  <a href="#" class="nav-link" data-page="blog">Journal</a>
+  <a href="#" class="nav-link" data-page="contact">Contact</a>
+  <a href="#" class="btn btn-gold" data-page="booking" style="margin-top:20px">Book Appointment</a>
+</div>
+
+<!-- ==================== PAGE 1: HOME ==================== -->
+<div class="page active" id="page-home">
+
+  <!-- 1. Hero -->
+  <section class="hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <span class="label">Luxury Beauty Salon</span>
+      <h1 class="heading-xl">Where Beauty<br>Meets Elegance</h1>
+      <p>Step into a sanctuary of refined beauty. Our master artisans craft personalized experiences that celebrate your unique radiance.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book an Appointment</a>
+        <a href="#" class="btn btn-outline-light btn-lg" data-page="services">Explore Services</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="line"></div>
+    </div>
+  </section>
+
+  <!-- 2. Introduction -->
+  <section class="section bg-white">
+    <div class="split">
+      <div class="split-img reveal">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=900&q=80" alt="Salon interior elegance">
+      </div>
+      <div class="split-content reveal reveal-delay-2">
+        <span class="label">Our Philosophy</span>
+        <h2 class="heading-lg">Beauty, Elevated<br>to an Art Form</h2>
+        <div class="divider"></div>
+        <p class="body-lg" style="margin-bottom:20px">At ÉLÉVÉ, we believe true beauty is not created — it is revealed. Every treatment is a carefully composed ritual, blending time-honored techniques with contemporary artistry.</p>
+        <p class="body-md" style="margin-bottom:36px">Our atelier was founded on the principle that luxury lies in the details: the warmth of a welcome, the precision of a cut, the serenity of a space designed solely for you.</p>
+        <a href="#" class="btn btn-outline" data-page="about">Discover More <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Signature Services -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">What We Offer</span>
+        <h2 class="heading-lg">Signature Services</h2>
+        <div class="divider divider-center"></div>
+        <p class="body-lg" style="max-width:520px;margin:0 auto">Curated treatments designed to enhance your natural beauty with precision and grace.</p>
+      </div>
+      <div class="card-grid">
+        <div class="service-card reveal">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80" alt="Hair Styling"></div>
+          <div class="service-card-body">
+            <h3>Hair Styling</h3>
+            <p>Precision cuts and couture styling tailored to your face shape, lifestyle, and personal aesthetic.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=600&q=80" alt="Hair Coloring"></div>
+          <div class="service-card-body">
+            <h3>Hair Coloring</h3>
+            <p>Master colorists create dimensional, luminous color using premium European formulations.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Facial"></div>
+          <div class="service-card-body">
+            <h3>Facial Treatments</h3>
+            <p>Advanced skincare rituals that restore radiance using clinical-grade botanicals and technology.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+        <div class="service-card reveal">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Makeup"></div>
+          <div class="service-card-body">
+            <h3>Makeup Artistry</h3>
+            <p>From soft editorial looks to red-carpet glamour — makeup that enhances, never masks.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Nails"></div>
+          <div class="service-card-body">
+            <h3>Nail Couture</h3>
+            <p>Meticulous manicures and pedicures with luxury lacquers and intricate nail artistry.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80" alt="Bridal Beauty"></div>
+          <div class="service-card-body">
+            <h3>Bridal Beauty</h3>
+            <p>Complete bridal packages ensuring you radiate timeless elegance on your most precious day.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. The Salon Experience -->
+  <section class="section bg-charcoal" style="background-image:url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1600&q=80');background-size:cover;background-position:center;background-blend-mode:overlay;background-color:rgba(44,42,40,0.88)">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:72px">
+        <span class="label" style="color:var(--champagne-light)">The Difference</span>
+        <h2 class="heading-lg" style="color:var(--white)">The ÉLÉVÉ Experience</h2>
+        <div class="divider divider-center"></div>
+        <p class="body-lg" style="max-width:560px;margin:0 auto;color:rgba(255,253,249,0.7)">Every detail has been considered to create an atmosphere of quiet luxury and profound care.</p>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-item reveal">
+          <div class="exp-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="stroke:var(--champagne-light)"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"/></svg></div>
+          <h4 style="color:var(--white)">Expert Professionals</h4>
+          <p style="color:rgba(255,253,249,0.55)">Internationally trained artisans with decades of collective expertise in luxury beauty.</p>
+        </div>
+        <div class="exp-item reveal reveal-delay-1">
+          <div class="exp-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="stroke:var(--champagne-light)"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z"/></svg></div>
+          <h4 style="color:var(--white)">Premium Products</h4>
+          <p style="color:rgba(255,253,249,0.55)">Exclusively curated from the world's finest houses — Oribe, La Mer, Chanel, and more.</p>
+        </div>
+        <div class="exp-item reveal reveal-delay-2">
+          <div class="exp-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="stroke:var(--champagne-light)"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg></div>
+          <h4 style="color:var(--white)">Personalized Care</h4>
+          <p style="color:rgba(255,253,249,0.55)">Bespoke consultations ensure every treatment is tailored uniquely to you.</p>
+        </div>
+        <div class="exp-item reveal reveal-delay-3">
+          <div class="exp-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24" style="stroke:var(--champagne-light)"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-4 0a1 1 0 01-1-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 01-1 1h-2z"/></svg></div>
+          <h4 style="color:var(--white)">Relaxing Environment</h4>
+          <p style="color:rgba(255,253,249,0.55)">An oasis of calm designed with natural materials, soft light, and serene acoustics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Beauty Transformations -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Our Work</span>
+        <h2 class="heading-lg">Beauty Transformations</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="ba-tabs reveal">
+        <button class="ba-tab active" data-filter="all">All</button>
+        <button class="ba-tab" data-filter="hair">Hair</button>
+        <button class="ba-tab" data-filter="makeup">Makeup</button>
+        <button class="ba-tab" data-filter="nails">Nails</button>
+        <button class="ba-tab" data-filter="skin">Skin</button>
+      </div>
+      <div class="ba-grid reveal">
+        <div class="ba-item">
+          <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=700&q=80" alt="Before transformation">
+          <span class="ba-label">Before</span>
+        </div>
+        <div class="ba-item">
+          <img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=700&q=80" alt="After transformation">
+          <span class="ba-label right">After</span>
+        </div>
+        <div class="ba-item">
+          <img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=700&q=80" alt="Makeup before">
+          <span class="ba-label">Before</span>
+        </div>
+        <div class="ba-item">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=700&q=80" alt="Makeup after">
+          <span class="ba-label right">After</span>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px">
+        <a href="#" class="btn btn-outline" data-page="gallery">View Full Gallery</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Meet Our Experts -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">The Artisans</span>
+        <h2 class="heading-lg">Meet Our Experts</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Isabella Moreau"></div>
+          <h4>Isabella Moreau</h4>
+          <p class="specialty">Creative Director</p>
+          <p class="exp-years">18 Years Experience</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=500&q=80" alt="Sophia Chen"></div>
+          <h4>Sophia Chen</h4>
+          <p class="specialty">Master Colorist</p>
+          <p class="exp-years">14 Years Experience</p>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=500&q=80" alt="Amélie Dubois"></div>
+          <h4>Amélie Dubois</h4>
+          <p class="specialty">Skin Specialist</p>
+          <p class="exp-years">12 Years Experience</p>
+        </div>
+        <div class="team-card reveal reveal-delay-3">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80" alt="Victoria Hayes"></div>
+          <h4>Victoria Hayes</h4>
+          <p class="specialty">Bridal Artist</p>
+          <p class="exp-years">10 Years Experience</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:56px">
+        <a href="#" class="btn btn-outline" data-page="team">Meet the Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Client Love -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Testimonials</span>
+        <h2 class="heading-lg">Client Love</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="testimonial-slider reveal">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"ÉLÉVÉ transformed not just my hair, but how I feel about myself. The attention to detail, the quiet luxury of the space, and Isabella's artistry are simply unmatched."</p>
+              <div class="testimonial-author">Caroline Ashford<span>Hair Transformation Client</span></div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"My bridal experience was pure magic. From the trial to the wedding morning, every moment felt curated with love. I have never felt more beautiful."</p>
+              <div class="testimonial-author">Elena Rossi<span>Bridal Package Client</span></div>
+            </div>
+          </div>
+          <div class="testimonial-slide">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p class="testimonial-text">"The facial treatments here are extraordinary. Amélie's knowledge of skin is profound, and the results speak for themselves. My skin has never glowed like this."</p>
+              <div class="testimonial-author">Priya Sharma<span>Skincare Client</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="slider-nav" id="testimonialDots">
+          <button class="slider-dot active" data-slide="0"></button>
+          <button class="slider-dot" data-slide="1"></button>
+          <button class="slider-dot" data-slide="2"></button>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:40px">
+        <a href="#" class="btn btn-outline" data-page="testimonials">Read More Reviews</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Special Packages -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">Curated Collections</span>
+        <h2 class="heading-lg">Special Packages</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="pkg-grid">
+        <div class="pkg-card reveal">
+          <h3>Glow Package</h3>
+          <p class="body-sm">Radiance Ritual</p>
+          <div class="pkg-price">$280<span></span></div>
+          <ul class="pkg-features">
+            <li>Signature Facial</li>
+            <li>Express Manicure</li>
+            <li>Brow Shaping</li>
+            <li>Complimentary Tea Service</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+        </div>
+        <div class="pkg-card featured reveal reveal-delay-1">
+          <h3>Bridal Package</h3>
+          <p class="body-sm">Your Perfect Day</p>
+          <div class="pkg-price">$850<span></span></div>
+          <ul class="pkg-features">
+            <li>Bridal Hair & Makeup Trial</li>
+            <li>Wedding Day Hair & Makeup</li>
+            <li>Touch-Up Kit</li>
+            <li>Champagne Reception</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-sm" data-page="booking">Book Now</a>
+        </div>
+        <div class="pkg-card reveal reveal-delay-2">
+          <h3>Hair Transformation</h3>
+          <p class="body-sm">Complete Renewal</p>
+          <div class="pkg-price">$420<span></span></div>
+          <ul class="pkg-features">
+            <li>Consultation & Color</li>
+            <li>Precision Cut</li>
+            <li>Deep Conditioning</li>
+            <li>Styling Tutorial</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+        </div>
+        <div class="pkg-card reveal reveal-delay-3">
+          <h3>Self-Care Package</h3>
+          <p class="body-sm">Full Day Indulgence</p>
+          <div class="pkg-price">$550<span></span></div>
+          <ul class="pkg-features">
+            <li>Full Hair Service</li>
+            <li>Luxury Facial</li>
+            <li>Mani-Pedi Duo</li>
+            <li>Spa Lunch Included</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Final CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <span class="label" style="color:var(--champagne-light)">Begin Your Journey</span>
+      <h2 class="heading-lg">Your Best Look<br>Starts Here.</h2>
+      <p>Reserve your private appointment and experience beauty elevated to its finest form.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Your Appointment</a>
+      <div class="cta-meta">
+        <div class="cta-meta-item">
+          <div class="meta-label">Phone</div>
+          <div class="meta-value">+1 (212) 555-0180</div>
+        </div>
+        <div class="cta-meta-item">
+          <div class="meta-label">Hours</div>
+          <div class="meta-value">Tue–Sat 9AM–7PM</div>
+        </div>
+        <div class="cta-meta-item">
+          <div class="meta-label">Location</div>
+          <div class="meta-value">12 Mercer St, SoHo, NYC</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 2: ABOUT ==================== -->
+<div class="page" id="page-about">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Our Heritage</span>
+      <h1 class="heading-xl">About ÉLÉVÉ</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">A legacy of beauty craftsmanship, refined over a decade of artisanal excellence.</p>
+    </div>
+  </section>
+
+  <!-- Our Story -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="asym-grid">
+        <div class="reveal">
+          <span class="label">Since 2014</span>
+          <h2 class="heading-lg">Our Story</h2>
+          <div class="divider"></div>
+          <p class="body-lg" style="margin-bottom:20px">ÉLÉVÉ was born from a singular vision: to create a beauty sanctuary where artistry, science, and hospitality converge.</p>
+          <p class="body-md" style="margin-bottom:16px">Founded by Isabella Moreau in the heart of SoHo, our atelier began as an intimate studio serving a discerning clientele who sought more than a conventional salon experience. Word of Isabella's extraordinary talent traveled quickly through New York's fashion and society circles.</p>
+          <p class="body-md">Today, ÉLÉVÉ stands as one of the city's most coveted beauty destinations — a place where time slows, craftsmanship thrives, and every guest leaves transformed.</p>
+        </div>
+        <div class="overlap-imgs reveal reveal-delay-2">
+          <div class="img-main"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=700&q=80" alt="Salon story"></div>
+          <div class="img-sec"><img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=500&q=80" alt="Salon detail"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section bg-beige">
+    <div class="container-narrow text-center reveal">
+      <span class="label">Belief System</span>
+      <h2 class="heading-lg">Our Philosophy</h2>
+      <div class="divider divider-center"></div>
+      <div class="editorial-quote">
+        <blockquote>"We do not impose beauty. We uncover it — patiently, precisely, and with profound respect for the individual."</blockquote>
+        <cite>— Isabella Moreau, Founder</cite>
+      </div>
+      <p class="body-lg" style="margin-top:32px">Our approach is rooted in three pillars: listening deeply to each client, employing only the finest materials and methods, and creating an atmosphere where transformation feels natural and joyful.</p>
+    </div>
+  </section>
+
+  <!-- Mission & Values -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">What Guides Us</span>
+        <h2 class="heading-lg">Mission & Values</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="values-grid">
+        <div class="value-card reveal">
+          <div class="value-num">01</div>
+          <h3>Artistry First</h3>
+          <p class="body-sm">Every service is approached as a creative act. We never rush, never compromise, and never deliver anything less than exceptional.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-1">
+          <div class="value-num">02</div>
+          <h3>Honest Beauty</h3>
+          <p class="body-sm">We enhance what is already there. Our goal is a version of you that feels authentic, elevated, and effortlessly radiant.</p>
+        </div>
+        <div class="value-card reveal reveal-delay-2">
+          <div class="value-num">03</div>
+          <h3>Quiet Luxury</h3>
+          <p class="body-sm">True luxury whispers. From the linens we choose to the products we use, every detail reflects understated excellence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">The ÉLÉVÉ Difference</span>
+        <h2 class="heading-lg">Why Choose Us</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="stats-row reveal">
+        <div class="stat-item"><div class="stat-num">10+</div><div class="stat-label">Years of Excellence</div></div>
+        <div class="stat-item"><div class="stat-num">12k</div><div class="stat-label">Happy Clients</div></div>
+        <div class="stat-item"><div class="stat-num">18</div><div class="stat-label">Expert Artists</div></div>
+        <div class="stat-item"><div class="stat-num">4.9</div><div class="stat-label">Average Rating</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Salon Experience -->
+  <section class="section bg-white">
+    <div class="split split-reverse">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d125?w=900&q=80" alt="Salon experience"></div>
+      <div class="split-content beige reveal">
+        <span class="label">Immersive</span>
+        <h2 class="heading-lg">Our Salon Experience</h2>
+        <div class="divider"></div>
+        <p class="body-md" style="margin-bottom:16px">From the moment you step through our doors, you enter a carefully orchestrated world of calm. Soft lighting, curated scents, and the gentle murmur of conversation create an atmosphere designed for restoration.</p>
+        <p class="body-md" style="margin-bottom:16px">Private treatment rooms ensure complete discretion. Complimentary champagne and artisanal teas accompany every visit. And our team greets you not as a client, but as a cherished guest.</p>
+        <p class="body-md">This is beauty hospitality at its finest.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="asym-grid-rev" style="display:grid;grid-template-columns:0.9fr 1.1fr;gap:60px;align-items:center">
+        <div class="reveal">
+          <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700&q=80" alt="Premium products" style="box-shadow:var(--shadow-lg)">
+        </div>
+        <div class="reveal reveal-delay-1">
+          <span class="label">Craftsmanship</span>
+          <h2 class="heading-lg">Premium Products & Techniques</h2>
+          <div class="divider"></div>
+          <p class="body-md" style="margin-bottom:20px">We partner exclusively with the world's most prestigious beauty houses. Our color formulations come from Paris. Our skincare actives from Swiss laboratories. Our styling products from the ateliers of Oribe and R+Co.</p>
+          <p class="body-md" style="margin-bottom:20px">Our techniques are equally refined — blending classical European methods with the latest innovations in beauty science. Continuous education ensures our team remains at the forefront of the industry.</p>
+          <div style="display:flex;gap:24px;flex-wrap:wrap;margin-top:32px">
+            <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--champagne-dark);border:1px solid var(--champagne);padding:8px 16px">Oribe</span>
+            <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--champagne-dark);border:1px solid var(--champagne);padding:8px 16px">La Mer</span>
+            <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--champagne-dark);border:1px solid var(--champagne);padding:8px 16px">Chanel</span>
+            <span style="font-size:12px;letter-spacing:0.1em;text-transform:uppercase;color:var(--champagne-dark);border:1px solid var(--champagne);padding:8px 16px">Kerastase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Team Preview -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:64px">
+        <span class="label">The People</span>
+        <h2 class="heading-lg">Meet Our Team</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid" style="grid-template-columns:repeat(3,1fr);max-width:900px;margin:0 auto">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Isabella"></div>
+          <h4>Isabella Moreau</h4>
+          <p class="specialty">Founder & Creative Director</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=500&q=80" alt="Sophia"></div>
+          <h4>Sophia Chen</h4>
+          <p class="specialty">Master Colorist</p>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=500&q=80" alt="Amélie"></div>
+          <h4>Amélie Dubois</h4>
+          <p class="specialty">Lead Skin Specialist</p>
+        </div>
+      </div>
+      <div class="text-center" style="margin-top:48px">
+        <a href="#" class="btn btn-outline" data-page="team">View Full Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Experience ÉLÉVÉ</h2>
+      <p>We invite you to discover the art of elevated beauty. Your transformation awaits.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Your Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 3: SERVICES ==================== -->
+<div class="page" id="page-services">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Our Offerings</span>
+      <h1 class="heading-xl">Services</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">A complete repertoire of luxury beauty treatments, each performed with meticulous artistry.</p>
+    </div>
+  </section>
+
+  <!-- Hair Services -->
+  <section class="section bg-white">
+    <div class="split">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=900&q=80" alt="Hair services"></div>
+      <div class="split-content reveal">
+        <span class="label">Hair</span>
+        <h2 class="heading-lg">Hair Services</h2>
+        <div class="divider"></div>
+        <p class="body-md" style="margin-bottom:28px">From architectural cuts to effortless waves, our stylists craft looks that complement your bone structure, lifestyle, and personal style narrative.</p>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Signature Cut & Style</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$120–180</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Blowout & Styling</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$75–95</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Bridal / Event Hair</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$200–350</span></div>
+        <div style="margin-bottom:28px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Hair Extensions</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">from $400</span></div>
+        <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hair Color -->
+  <section class="section bg-beige" style="padding:0">
+    <div class="split split-reverse">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=900&q=80" alt="Hair color"></div>
+      <div class="split-content reveal">
+        <span class="label">Color</span>
+        <h2 class="heading-lg">Hair Color & Treatments</h2>
+        <div class="divider"></div>
+        <p class="body-md" style="margin-bottom:28px">Our master colorists create multi-dimensional, light-reflecting color using premium ammonia-free formulations. Every color service begins with a thorough consultation.</p>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Full Color</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$180–280</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Balayage / Ombré</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$280–450</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Highlights / Lowlights</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$220–380</span></div>
+        <div style="margin-bottom:28px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Gloss / Toner</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$65–95</span></div>
+        <a href="#" class="btn btn-outline-gold btn-sm" data-page="service-detail">View Details</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facial -->
+  <section class="section bg-white" style="padding:0">
+    <div class="split">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=900&q=80" alt="Facial"></div>
+      <div class="split-content reveal">
+        <span class="label">Skincare</span>
+        <h2 class="heading-lg">Facial & Skincare</h2>
+        <div class="divider"></div>
+        <p class="body-md" style="margin-bottom:28px">Advanced facial treatments combining clinical technology with luxurious botanical formulations for transformative results.</p>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Signature Facial</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$160 · 75min</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Anti-Aging Ritual</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$220 · 90min</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>HydraGlow Treatment</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$195 · 60min</span></div>
+        <div style="margin-bottom:28px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Acne Clarity Facial</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$175 · 75min</span></div>
+        <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makeup -->
+  <section class="section bg-beige" style="padding:0">
+    <div class="split split-reverse">
+      <div class="split-img reveal"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=900&q=80" alt="Makeup"></div>
+      <div class="split-content reveal">
+        <span class="label">Artistry</span>
+        <h2 class="heading-lg">Makeup Services</h2>
+        <div class="divider"></div>
+        <p class="body-md" style="margin-bottom:28px">Editorial-quality makeup for every occasion. Our artists use only prestige brands and techniques refined on fashion runways and film sets.</p>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Day / Natural Makeup</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$95</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Evening / Glamour</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$145</span></div>
+        <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Bridal Makeup</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$250</span></div>
+        <div style="margin-bottom:28px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Makeup Lesson</span><span class="text-gold" style="font-family:var(--serif);font-size:1.1rem">$180</span></div>
+        <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nails -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Manicure & Pedicure</span>
+        <h2 class="heading-lg">Nail Couture</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="card-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="service-card reveal">
+          <div class="service-card-img" style="height:220px"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Classic Manicure"></div>
+          <div class="service-card-body">
+            <h3>Classic Manicure</h3>
+            <p>Precision shaping, cuticle care, hand massage, and luxury lacquer. 45 min · $55</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-1">
+          <div class="service-card-img" style="height:220px"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80" alt="Gel Manicure"></div>
+          <div class="service-card-body">
+            <h3>Gel Manicure</h3>
+            <p>Long-lasting gel polish with chip-resistant finish and high-shine. 60 min · $75</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+          </div>
+        </div>
+        <div class="service-card reveal reveal-delay-2">
+          <div class="service-card-img" style="height:220px"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=600&q=80" alt="Luxury Pedicure"></div>
+          <div class="service-card-body">
+            <h3>Luxury Pedicure</h3>
+            <p>Soak, scrub, massage, and polish in our private pedicure lounges. 75 min · $85</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Brows & Lashes -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="asym-grid">
+        <div class="reveal">
+          <span class="label">Definition</span>
+          <h2 class="heading-lg">Brows & Lashes</h2>
+          <div class="divider"></div>
+          <p class="body-md" style="margin-bottom:28px">Frame your face with perfectly sculpted brows and lush lashes. Our specialists create natural-looking enhancement that opens and defines the eyes.</p>
+          <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Brow Sculpting</span><span class="text-gold" style="font-family:var(--serif)">$45</span></div>
+          <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Brow Tinting</span><span class="text-gold" style="font-family:var(--serif)">$35</span></div>
+          <div style="margin-bottom:8px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Lash Lift & Tint</span><span class="text-gold" style="font-family:var(--serif)">$120</span></div>
+          <div style="margin-bottom:28px;display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--beige)"><span>Classic Lash Extensions</span><span class="text-gold" style="font-family:var(--serif)">$180</span></div>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book Now</a>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=700&q=80" alt="Brows and lashes" style="box-shadow:var(--shadow-lg);height:480px;width:100%;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Your Special Day</span>
+        <h2 class="heading-lg">Bridal & Special Occasion</h2>
+        <div class="divider divider-center"></div>
+        <p class="body-lg" style="max-width:560px;margin:0 auto">Comprehensive beauty packages designed for brides and their parties, ensuring every detail is flawless.</p>
+      </div>
+      <div class="pkg-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="pkg-card reveal">
+          <h3>Bridal Trial</h3>
+          <div class="pkg-price">$200</div>
+          <ul class="pkg-features">
+            <li>Hair Trial Session</li>
+            <li>Makeup Trial</li>
+            <li>Style Consultation</li>
+            <li>Photo Documentation</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+        </div>
+        <div class="pkg-card featured reveal reveal-delay-1">
+          <h3>Complete Bridal</h3>
+          <div class="pkg-price">$850</div>
+          <ul class="pkg-features">
+            <li>Full Trial Session</li>
+            <li>Wedding Day Hair</li>
+            <li>Wedding Day Makeup</li>
+            <li>Touch-Up Artist On-Site</li>
+            <li>Champagne & Gifts</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-sm" data-page="booking">Book</a>
+        </div>
+        <div class="pkg-card reveal reveal-delay-2">
+          <h3>Bridal Party</h3>
+          <div class="pkg-price">$150<span>/person</span></div>
+          <ul class="pkg-features">
+            <li>Hair Styling</li>
+            <li>Makeup Application</li>
+            <li>Group Coordination</li>
+            <li>Timeline Planning</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Book CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Ready to Begin?</h2>
+      <p>Select your service and reserve a time with one of our specialists.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 4: SERVICE DETAIL ==================== -->
+<div class="page" id="page-service-detail">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Hair Color</span>
+      <h1 class="heading-xl">Balayage Artistry</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">Hand-painted, sun-kissed dimension crafted by master colorists for luminous, natural-looking color.</p>
+    </div>
+  </section>
+
+  <!-- Introduction -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="asym-grid">
+        <div class="reveal">
+          <span class="label">The Service</span>
+          <h2 class="heading-lg">An Introduction to<br>Our Balayage</h2>
+          <div class="divider"></div>
+          <p class="body-lg" style="margin-bottom:20px">Balayage — from the French "to sweep" — is a freehand highlighting technique that creates soft, graduated color with unparalleled dimension and movement.</p>
+          <p class="body-md">At ÉLÉVÉ, our approach is deeply personalized. We study your skin tone, natural base, lifestyle, and maintenance preferences before composing a color strategy unique to you. The result is color that looks as though the sun itself painted it.</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700&q=80" alt="Balayage detail" style="box-shadow:var(--shadow-lg);height:500px;width:100%;object-fit:cover">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Benefits -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Why Balayage</span>
+        <h2 class="heading-lg">Benefits</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="benefits-grid reveal">
+        <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Low Maintenance</h4><p>Grows out seamlessly with no harsh lines, reducing salon visits.</p></div></div>
+        <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Natural Dimension</h4><p>Multi-tonal color that catches light and creates movement.</p></div></div>
+        <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Customized Placement</h4><p>Hand-painted specifically for your features and face shape.</p></div></div>
+        <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Healthier Hair</h4><p>Less processing than traditional foils means stronger, shinier hair.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Included -->
+  <section class="section bg-white">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center">
+        <div class="reveal">
+          <span class="label">The Full Experience</span>
+          <h2 class="heading-lg">What's Included</h2>
+          <div class="divider"></div>
+          <ul class="included-list">
+            <li>In-depth color consultation (20 min)</li>
+            <li>Custom color formulation</li>
+            <li>Hand-painted balayage application</li>
+            <li>Processing with scalp massage</li>
+            <li>Toning for perfect finish</li>
+            <li>Deep conditioning treatment</li>
+            <li>Precision cut (optional add-on)</li>
+            <li>Professional blow-dry & style</li>
+            <li>Aftercare product recommendations</li>
+          </ul>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=700&q=80" alt="What's included" style="height:560px;width:100%;object-fit:cover;box-shadow:var(--shadow-lg)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">How It Works</span>
+        <h2 class="heading-lg">Treatment Process</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="process-steps reveal">
+        <div class="process-step"><h4>Consult</h4><p>We discuss your vision, assess your hair, and design a custom color plan.</p></div>
+        <div class="process-step"><h4>Prepare</h4><p>Hair is cleansed and sectioned. Your custom formula is mixed fresh.</p></div>
+        <div class="process-step"><h4>Paint</h4><p>Color is hand-painted in sweeping motions for natural graduation.</p></div>
+        <div class="process-step"><h4>Finish</h4><p>Tone, treat, cut, and style to reveal your luminous new color.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Results</span>
+        <h2 class="heading-lg">Transformation Gallery</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="ba-grid reveal">
+        <div class="ba-item"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=700&q=80" alt="Result 1"><span class="ba-label">Before</span></div>
+        <div class="ba-item"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=700&q=80" alt="Result 2"><span class="ba-label right">After</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section class="section bg-beige">
+    <div class="container-narrow">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Investment</span>
+        <h2 class="heading-lg">Pricing & Duration</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Partial Balayage</td><td class="duration">2–2.5 hrs</td><td class="price">$280–350</td></tr>
+          <tr><td>Full Balayage</td><td class="duration">3–3.5 hrs</td><td class="price">$380–450</td></tr>
+          <tr><td>Balayage + Cut</td><td class="duration">3.5–4 hrs</td><td class="price">$450–550</td></tr>
+          <tr><td>Balayage Refresh</td><td class="duration">1.5–2 hrs</td><td class="price">$180–250</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Questions</span>
+        <h2 class="heading-lg">Frequently Asked</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q">How long does balayage last? <span>+</span></button>
+          <div class="faq-a">With proper care, balayage typically looks fresh for 3–4 months. Because there are no harsh demarcation lines, it grows out gracefully and requires less frequent touch-ups than traditional highlights.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is balayage damaging to hair? <span>+</span></button>
+          <div class="faq-a">When performed correctly with premium products, balayage is one of the gentlest coloring techniques. We use bond-protecting additives and always finish with intensive conditioning treatments.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">How should I prepare for my appointment? <span>+</span></button>
+          <div class="faq-a">Come with clean, dry hair if possible. Bring inspiration photos, and feel free to wear a button-down shirt. We'll provide a luxury cape and ensure your comfort throughout.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Can balayage work on dark hair? <span>+</span></button>
+          <div class="faq-a">Absolutely. Balayage is stunning on all base colors. On darker hair, we create rich caramel and honey tones that add warmth and dimension without drastic lightening.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Ready for Your Transformation?</h2>
+      <p>Book your balayage appointment with one of our master colorists.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book This Service</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 5: GALLERY ==================== -->
+<div class="page" id="page-gallery">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Our Portfolio</span>
+      <h1 class="heading-xl">Gallery</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">A visual journal of transformations, artistry, and the quiet beauty of our atelier.</p>
+    </div>
+  </section>
+
+  <!-- Featured -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Spotlight</span>
+        <h2 class="heading-lg">Featured Transformation</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="ba-grid reveal" style="max-width:900px;margin:0 auto">
+        <div class="ba-item" style="aspect-ratio:3/4"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=700&q=80" alt="Featured before"><span class="ba-label">Before</span></div>
+        <div class="ba-item" style="aspect-ratio:3/4"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=700&q=80" alt="Featured after"><span class="ba-label right">After</span></div>
+      </div>
+      <p class="body-md text-center" style="margin-top:32px;max-width:500px;margin-left:auto;margin-right:auto">Complete hair transformation by Sophia Chen — from flat, single-process color to dimensional balayage with a precision lob cut.</p>
+    </div>
+  </section>
+
+  <!-- Gallery with filters -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div class="gallery-filters reveal">
+        <button class="filter-btn active" data-gallery="all">All</button>
+        <button class="filter-btn" data-gallery="hair">Hair</button>
+        <button class="filter-btn" data-gallery="color">Color</button>
+        <button class="filter-btn" data-gallery="makeup">Makeup</button>
+        <button class="filter-btn" data-gallery="nails">Nails</button>
+        <button class="filter-btn" data-gallery="skin">Skincare</button>
+        <button class="filter-btn" data-gallery="interior">Interior</button>
+      </div>
+      <div class="masonry reveal" id="galleryMasonry">
+        <div class="masonry-item" data-cat="hair"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80" alt="Hair 1"><div class="overlay"><span>Hair Styling</span></div></div>
+        <div class="masonry-item" data-cat="color"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=600&q=80" alt="Color 1"><div class="overlay"><span>Balayage</span></div></div>
+        <div class="masonry-item" data-cat="makeup"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Makeup 1"><div class="overlay"><span>Editorial Makeup</span></div></div>
+        <div class="masonry-item" data-cat="nails"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Nails 1"><div class="overlay"><span>Nail Art</span></div></div>
+        <div class="masonry-item" data-cat="skin"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Skin 1"><div class="overlay"><span>Facial Glow</span></div></div>
+        <div class="masonry-item" data-cat="interior"><img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=600&q=80" alt="Interior 1"><div class="overlay"><span>The Atelier</span></div></div>
+        <div class="masonry-item" data-cat="hair"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80" alt="Hair 2"><div class="overlay"><span>Bridal Hair</span></div></div>
+        <div class="masonry-item" data-cat="color"><img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=600&q=80" alt="Color 2"><div class="overlay"><span>Color Correction</span></div></div>
+        <div class="masonry-item" data-cat="makeup"><img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=600&q=80" alt="Makeup 2"><div class="overlay"><span>Soft Glam</span></div></div>
+        <div class="masonry-item" data-cat="interior"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d125?w=600&q=80" alt="Interior 2"><div class="overlay"><span>Treatment Room</span></div></div>
+        <div class="masonry-item" data-cat="nails"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=600&q=80" alt="Nails 2"><div class="overlay"><span>Gel Manicure</span></div></div>
+        <div class="masonry-item" data-cat="skin"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&q=80" alt="Skin 2"><div class="overlay"><span>Skincare Ritual</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hair Gallery section header style -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Category</span>
+        <h2 class="heading-lg">Hair Gallery</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px" class="reveal">
+        <div style="aspect-ratio:3/4;overflow:hidden"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=400&q=80" alt="Hair g1" style="width:100%;height:100%;transition:transform 0.7s" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'"></div>
+        <div style="aspect-ratio:3/4;overflow:hidden"><img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=400&q=80" alt="Hair g2" style="width:100%;height:100%;transition:transform 0.7s" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'"></div>
+        <div style="aspect-ratio:3/4;overflow:hidden"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=400&q=80" alt="Hair g3" style="width:100%;height:100%;transition:transform 0.7s" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'"></div>
+        <div style="aspect-ratio:3/4;overflow:hidden"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400&q=80" alt="Hair g4" style="width:100%;height:100%;transition:transform 0.7s" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Color Gallery -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Category</span>
+        <h2 class="heading-lg">Hair Color Gallery</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px;grid-template-rows:250px 250px" class="reveal">
+        <div style="grid-row:span 2;overflow:hidden"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=700&q=80" alt="Color main" style="width:100%;height:100%;transition:transform 0.7s" onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"></div>
+        <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=400&q=80" alt="Color 2" style="width:100%;height:100%"></div>
+        <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80" alt="Color 3" style="width:100%;height:100%"></div>
+        <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80" alt="Color 4" style="width:100%;height:100%"></div>
+        <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=400&q=80" alt="Color 5" style="width:100%;height:100%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makeup Gallery -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Category</span>
+        <h2 class="heading-lg">Makeup Gallery</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="card-grid reveal">
+        <div style="overflow:hidden;aspect-ratio:1;box-shadow:var(--shadow-md)"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=500&q=80" alt="MU1" style="width:100%;height:100%"></div>
+        <div style="overflow:hidden;aspect-ratio:1;box-shadow:var(--shadow-md)"><img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=500&q=80" alt="MU2" style="width:100%;height:100%"></div>
+        <div style="overflow:hidden;aspect-ratio:1;box-shadow:var(--shadow-md)"><img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=500&q=80" alt="MU3" style="width:100%;height:100%"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nails & Skincare mini -->
+  <section class="section bg-ivory">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px">
+        <div class="reveal">
+          <span class="label">Nails</span>
+          <h3 class="heading-md" style="margin-bottom:24px">Nail Gallery</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80" alt="N1" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1519014816548-bf5fe059798b?w=400&q=80" alt="N2" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1632345031435-8727f6897d53?w=400&q=80" alt="N3" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=400&q=80" alt="N4" style="width:100%;height:100%"></div>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <span class="label">Skincare</span>
+          <h3 class="heading-md" style="margin-bottom:24px">Skincare Gallery</h3>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80" alt="S1" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=400&q=80" alt="S2" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=400&q=80" alt="S3" style="width:100%;height:100%"></div>
+            <div style="aspect-ratio:1;overflow:hidden"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80" alt="S4" style="width:100%;height:100%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interior -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">The Space</span>
+        <h2 class="heading-lg">Salon Interior</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1.5fr 1fr;gap:16px" class="reveal">
+        <div style="aspect-ratio:16/10;overflow:hidden"><img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=900&q=80" alt="Interior main" style="width:100%;height:100%"></div>
+        <div style="display:grid;grid-template-rows:1fr 1fr;gap:16px">
+          <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d125?w=500&q=80" alt="Int 2" style="width:100%;height:100%"></div>
+          <div style="overflow:hidden"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Int 3" style="width:100%;height:100%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Be Our Next Masterpiece</h2>
+      <p>Every transformation begins with a single appointment.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 6: TEAM ==================== -->
+<div class="page" id="page-team">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">The Artisans</span>
+      <h1 class="heading-xl">Our Team</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">Meet the extraordinary talents who bring the ÉLÉVÉ vision to life every day.</p>
+    </div>
+  </section>
+
+  <!-- Meet Experts -->
+  <section class="section bg-white">
+    <div class="container-narrow text-center reveal">
+      <span class="label">Introduction</span>
+      <h2 class="heading-lg">Meet Our Experts</h2>
+      <div class="divider divider-center"></div>
+      <p class="body-lg">Each member of our team has been carefully selected not only for their technical mastery, but for their warmth, intuition, and dedication to the craft of beauty. Together, they form a collective of artists who continually push the boundaries of their disciplines.</p>
+    </div>
+  </section>
+
+  <!-- Hair Specialists -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Hair Department</span>
+        <h2 class="heading-lg">Hair Specialists</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Isabella"></div>
+          <h4>Isabella Moreau</h4>
+          <p class="specialty">Creative Director · Hair</p>
+          <p class="exp-years">L'Oréal Professionnel Certified · 18 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Trained in Paris and London. Specializes in architectural cuts and editorial styling for fashion week.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=500&q=80" alt="Sophia"></div>
+          <h4>Sophia Chen</h4>
+          <p class="specialty">Master Colorist</p>
+          <p class="exp-years">Redken Certified Colorist · 14 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Known for her ethereal balayage work and color corrections that have been featured in Vogue.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-2">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=500&q=80" alt="Marcus"></div>
+          <h4>Marcus Webb</h4>
+          <p class="specialty">Senior Stylist</p>
+          <p class="exp-years">Vidal Sassoon Academy · 11 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Precision cutting specialist with a modern approach to classic techniques and men's grooming.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makeup Artists -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Makeup Department</span>
+        <h2 class="heading-lg">Makeup Artists</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid" style="grid-template-columns:repeat(2,1fr);max-width:700px;margin:0 auto">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=500&q=80" alt="Victoria"></div>
+          <h4>Victoria Hayes</h4>
+          <p class="specialty">Lead Bridal & Editorial Artist</p>
+          <p class="exp-years">MAC Pro · Cinema Makeup School · 10 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Has painted faces for Harper's Bazaar shoots and over 200 weddings. Master of luminous, lasting beauty.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=500&q=80" alt="Nadia"></div>
+          <h4>Nadia Okonkwo</h4>
+          <p class="specialty">Makeup Artist</p>
+          <p class="exp-years">Make Up For Ever Academy · 7 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Specializes in melanin-rich skin tones and bold editorial looks with a refined hand.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skincare -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Skincare Department</span>
+        <h2 class="heading-lg">Skincare Specialists</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid" style="grid-template-columns:repeat(2,1fr);max-width:700px;margin:0 auto">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=500&q=80" alt="Amélie"></div>
+          <h4>Amélie Dubois</h4>
+          <p class="specialty">Lead Skin Specialist</p>
+          <p class="exp-years">CIDESCO Diplomate · 12 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Trained in Geneva. Expert in advanced facial technology, peels, and holistic skin health.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80" alt="Yuki"></div>
+          <h4>Yuki Tanaka</h4>
+          <p class="specialty">Esthetician</p>
+          <p class="exp-years">Japanese Onsen Therapy · 8 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Brings Eastern skincare wisdom with lymphatic drainage expertise and botanical knowledge.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Nail Artists -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Nail Department</span>
+        <h2 class="heading-lg">Nail Artists</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="team-grid" style="grid-template-columns:repeat(2,1fr);max-width:700px;margin:0 auto">
+        <div class="team-card reveal">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Clara"></div>
+          <h4>Clara Fontaine</h4>
+          <p class="specialty">Lead Nail Artist</p>
+          <p class="exp-years">OPI Master · Nailympia Award · 9 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Award-winning nail artist specializing in intricate hand-painted designs and luxury gel systems.</p>
+        </div>
+        <div class="team-card reveal reveal-delay-1">
+          <div class="team-img"><img src="https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=500&q=80" alt="Priya"></div>
+          <h4>Priya Mehta</h4>
+          <p class="specialty">Nail Technician</p>
+          <p class="exp-years">CND Shellac Certified · 6 yrs</p>
+          <p class="body-sm" style="margin-top:12px;padding:0 12px">Known for her meticulous prep work and elegant, wearable nail designs that last.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Philosophy -->
+  <section class="section bg-charcoal">
+    <div class="container-narrow text-center reveal">
+      <span class="label" style="color:var(--champagne-light)">Our Approach</span>
+      <h2 class="heading-lg" style="color:var(--white)">Team Philosophy</h2>
+      <div class="divider divider-center"></div>
+      <p class="body-lg" style="color:rgba(255,253,249,0.7);margin-bottom:24px">We believe the best beauty work happens when technical excellence meets genuine human connection. Our team collaborates constantly — sharing techniques, critiquing each other's work, and celebrating every client's transformation as a collective achievement.</p>
+      <p class="body-md" style="color:rgba(255,253,249,0.5)">Continuous education is non-negotiable. Every artist attends advanced training at least twice yearly, ensuring ÉLÉVÉ remains at the cutting edge of global beauty culture.</p>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Credentials</span>
+        <h2 class="heading-lg">Experience & Certifications</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="stats-row reveal">
+        <div class="stat-item"><div class="stat-num">120+</div><div class="stat-label">Combined Years</div></div>
+        <div class="stat-item"><div class="stat-num">45</div><div class="stat-label">Certifications</div></div>
+        <div class="stat-item"><div class="stat-num">12</div><div class="stat-label">Awards Won</div></div>
+        <div class="stat-item"><div class="stat-num">8</div><div class="stat-label">Countries Trained</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Book with Our Experts</h2>
+      <p>Choose your preferred specialist when you schedule your appointment.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 7: PRICING ==================== -->
+<div class="page" id="page-pricing">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1600948836101-f9ffda59d125?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Transparency</span>
+      <h1 class="heading-xl">Pricing</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">Clear, considered pricing for every service. Luxury should never come with surprises.</p>
+    </div>
+  </section>
+
+  <!-- Hair Pricing -->
+  <section class="section bg-white">
+    <div class="container-narrow">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Hair</span>
+        <h2 class="heading-md">Hair Services</h2>
+        <div class="divider"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Consultation</td><td class="duration">15 min</td><td class="price">Complimentary</td></tr>
+          <tr><td>Signature Cut & Style</td><td class="duration">60 min</td><td class="price">$120–180</td></tr>
+          <tr><td>Blowout</td><td class="duration">45 min</td><td class="price">$75–95</td></tr>
+          <tr><td>Updo / Event Styling</td><td class="duration">60–90 min</td><td class="price">$150–250</td></tr>
+          <tr><td>Hair Extensions (install)</td><td class="duration">2–3 hrs</td><td class="price">from $400</td></tr>
+          <tr><td>Deep Conditioning Treatment</td><td class="duration">30 min</td><td class="price">$55</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Color Pricing -->
+  <section class="section bg-beige">
+    <div class="container-narrow">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Color</span>
+        <h2 class="heading-md">Hair Color Pricing</h2>
+        <div class="divider"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Root Touch-Up</td><td class="duration">90 min</td><td class="price">$120–160</td></tr>
+          <tr><td>Full Single Process</td><td class="duration">2 hrs</td><td class="price">$180–280</td></tr>
+          <tr><td>Partial Highlights</td><td class="duration">2 hrs</td><td class="price">$180–260</td></tr>
+          <tr><td>Full Highlights</td><td class="duration">2.5–3 hrs</td><td class="price">$280–380</td></tr>
+          <tr><td>Balayage</td><td class="duration">3–3.5 hrs</td><td class="price">$280–450</td></tr>
+          <tr><td>Color Correction</td><td class="duration">4+ hrs</td><td class="price">from $400</td></tr>
+          <tr><td>Gloss / Toner</td><td class="duration">30 min</td><td class="price">$65–95</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Facial Pricing -->
+  <section class="section bg-white">
+    <div class="container-narrow">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Skincare</span>
+        <h2 class="heading-md">Facial & Skincare Pricing</h2>
+        <div class="divider"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Signature Facial</td><td class="duration">75 min</td><td class="price">$160</td></tr>
+          <tr><td>Anti-Aging Ritual</td><td class="duration">90 min</td><td class="price">$220</td></tr>
+          <tr><td>HydraGlow Treatment</td><td class="duration">60 min</td><td class="price">$195</td></tr>
+          <tr><td>Acne Clarity Facial</td><td class="duration">75 min</td><td class="price">$175</td></tr>
+          <tr><td>Chemical Peel</td><td class="duration">45 min</td><td class="price">$150–250</td></tr>
+          <tr><td>Microdermabrasion</td><td class="duration">45 min</td><td class="price">$140</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Makeup Pricing -->
+  <section class="section bg-beige">
+    <div class="container-narrow">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Makeup</span>
+        <h2 class="heading-md">Makeup Pricing</h2>
+        <div class="divider"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Natural / Day Makeup</td><td class="duration">45 min</td><td class="price">$95</td></tr>
+          <tr><td>Evening / Glamour</td><td class="duration">60 min</td><td class="price">$145</td></tr>
+          <tr><td>Bridal Makeup</td><td class="duration">75 min</td><td class="price">$250</td></tr>
+          <tr><td>Bridal Trial</td><td class="duration">90 min</td><td class="price">$150</td></tr>
+          <tr><td>Makeup Lesson</td><td class="duration">90 min</td><td class="price">$180</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Nails Pricing -->
+  <section class="section bg-white">
+    <div class="container-narrow">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Nails</span>
+        <h2 class="heading-md">Nails Pricing</h2>
+        <div class="divider"></div>
+      </div>
+      <table class="pricing-table reveal">
+        <thead><tr><th>Service</th><th>Duration</th><th>Price</th></tr></thead>
+        <tbody>
+          <tr><td>Classic Manicure</td><td class="duration">45 min</td><td class="price">$55</td></tr>
+          <tr><td>Gel Manicure</td><td class="duration">60 min</td><td class="price">$75</td></tr>
+          <tr><td>Luxury Pedicure</td><td class="duration">75 min</td><td class="price">$85</td></tr>
+          <tr><td>Gel Pedicure</td><td class="duration">90 min</td><td class="price">$100</td></tr>
+          <tr><td>Nail Art (per nail)</td><td class="duration">—</td><td class="price">from $8</td></tr>
+          <tr><td>Mani-Pedi Duo</td><td class="duration">2 hrs</td><td class="price">$125</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Bridal Packages -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Weddings</span>
+        <h2 class="heading-lg">Bridal Packages</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="pkg-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="pkg-card reveal">
+          <h3>Essential</h3>
+          <div class="pkg-price">$550</div>
+          <ul class="pkg-features">
+            <li>Hair Trial</li>
+            <li>Makeup Trial</li>
+            <li>Wedding Day Hair</li>
+            <li>Wedding Day Makeup</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+        </div>
+        <div class="pkg-card featured reveal reveal-delay-1">
+          <h3>Complete</h3>
+          <div class="pkg-price">$850</div>
+          <ul class="pkg-features">
+            <li>Full Trial Session</li>
+            <li>Wedding Day Hair & Makeup</li>
+            <li>Touch-Up Kit</li>
+            <li>On-Site Artist (2 hrs)</li>
+            <li>Champagne Service</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-sm" data-page="booking">Book</a>
+        </div>
+        <div class="pkg-card reveal reveal-delay-2">
+          <h3>Grandeur</h3>
+          <div class="pkg-price">$1,400</div>
+          <ul class="pkg-features">
+            <li>Everything in Complete</li>
+            <li>Full Bridal Party (4)</li>
+            <li>On-Site All Day</li>
+            <li>Pre-Wedding Facial</li>
+            <li>Luxury Gift Set</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="booking">Book</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Membership -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Membership</span>
+        <h2 class="heading-lg">Special Packages & Membership</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="pkg-grid" style="grid-template-columns:repeat(3,1fr)">
+        <div class="pkg-card reveal">
+          <h3>Glow Monthly</h3>
+          <div class="pkg-price">$199<span>/mo</span></div>
+          <ul class="pkg-features">
+            <li>1 Signature Facial</li>
+            <li>1 Classic Manicure</li>
+            <li>10% Off All Services</li>
+            <li>Priority Booking</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="contact">Inquire</a>
+        </div>
+        <div class="pkg-card featured reveal reveal-delay-1">
+          <h3>Luxe Monthly</h3>
+          <div class="pkg-price">$349<span>/mo</span></div>
+          <ul class="pkg-features">
+            <li>1 Hair Service</li>
+            <li>1 Premium Facial</li>
+            <li>1 Gel Mani-Pedi</li>
+            <li>15% Off All Services</li>
+            <li>Exclusive Event Access</li>
+          </ul>
+          <a href="#" class="btn btn-gold btn-sm" data-page="contact">Inquire</a>
+        </div>
+        <div class="pkg-card reveal reveal-delay-2">
+          <h3>Annual VIP</h3>
+          <div class="pkg-price">$3,600<span>/yr</span></div>
+          <ul class="pkg-features">
+            <li>All Luxe Benefits</li>
+            <li>2 Guest Passes/mo</li>
+            <li>20% Off Products</li>
+            <li>Birthday Experience</li>
+            <li>Private After-Hours Access</li>
+          </ul>
+          <a href="#" class="btn btn-outline-gold btn-sm" data-page="contact">Inquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Invest in Yourself</h2>
+      <p>Book your appointment and experience the ÉLÉVÉ difference.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 8: TESTIMONIALS ==================== -->
+<div class="page" id="page-testimonials">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Kind Words</span>
+      <h1 class="heading-xl">Testimonials</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">The voices of those who have experienced the ÉLÉVÉ difference.</p>
+    </div>
+  </section>
+
+  <!-- Overall Rating -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Excellence Measured</span>
+        <h2 class="heading-lg">Overall Client Rating</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="rating-overview reveal">
+        <div class="rating-big">
+          <div class="num">4.9</div>
+          <div class="stars">★★★★★</div>
+          <p class="body-sm">Based on 2,400+ reviews</p>
+        </div>
+        <div class="rating-bars">
+          <div class="rating-bar-row"><span>5</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:92%"></div></div><span>92%</span></div>
+          <div class="rating-bar-row"><span>4</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:6%"></div></div><span>6%</span></div>
+          <div class="rating-bar-row"><span>3</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:1.5%"></div></div><span>1.5%</span></div>
+          <div class="rating-bar-row"><span>2</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0.3%"></div></div><span>0.3%</span></div>
+          <div class="rating-bar-row"><span>1</span><div class="rating-bar-track"><div class="rating-bar-fill" style="width:0.2%"></div></div><span>0.2%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Reviews -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">Highlights</span>
+        <h2 class="heading-lg">Featured Reviews</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="card-grid">
+        <div class="testimonial-card reveal" style="max-width:none;padding:40px 32px">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text" style="font-size:1.15rem">"Walking into ÉLÉVÉ feels like entering another world. The calm, the beauty, the sheer professionalism — I've never experienced anything like it."</p>
+          <div class="testimonial-author">Margaret Chen<span>New York</span></div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-1" style="max-width:none;padding:40px 32px">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text" style="font-size:1.15rem">"Sophia is a color genius. She took my over-processed hair and gave me the most natural, luminous balayage I've ever had. Obsessed."</p>
+          <div class="testimonial-author">Jessica Park<span>Brooklyn</span></div>
+        </div>
+        <div class="testimonial-card reveal reveal-delay-2" style="max-width:none;padding:40px 32px">
+          <div class="stars">★★★★★</div>
+          <p class="testimonial-text" style="font-size:1.15rem">"The bridal package was worth every penny. Victoria made me feel like the most beautiful version of myself. Tears of joy, genuinely."</p>
+          <div class="testimonial-author">Sarah Mitchell<span>Manhattan</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hair Reviews -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Hair Transformation Reviews</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="card-grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+        <div style="background:var(--beige-soft);padding:36px;border-left:3px solid var(--champagne)" class="reveal">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"Isabella gave me a cut that completely changed how I see myself. It's been three months and I still get compliments daily."</p>
+          <p class="body-sm" style="font-weight:500">— Rachel T. · Signature Cut</p>
+        </div>
+        <div style="background:var(--beige-soft);padding:36px;border-left:3px solid var(--champagne)" class="reveal reveal-delay-1">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"Best color correction of my life. I came in with orange disaster hair and left with the most beautiful ash brown."</p>
+          <p class="body-sm" style="font-weight:500">— Diana K. · Color Correction</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makeup Reviews -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Makeup Reviews</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="card-grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+        <div style="background:var(--white);padding:36px;box-shadow:var(--shadow-sm)" class="reveal">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"Victoria's makeup lasted 14 hours through tears, dancing, and humidity. Still looked flawless in every photo."</p>
+          <p class="body-sm" style="font-weight:500">— Emily R. · Bridal Makeup</p>
+        </div>
+        <div style="background:var(--white);padding:36px;box-shadow:var(--shadow-sm)" class="reveal reveal-delay-1">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"The makeup lesson was transformative. I finally understand how to work with my features. Best investment."</p>
+          <p class="body-sm" style="font-weight:500">— Aisha M. · Makeup Lesson</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skincare Reviews -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Skincare Reviews</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="card-grid-2" style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+        <div style="background:var(--beige-soft);padding:36px;border-left:3px solid var(--champagne)" class="reveal">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"Amélie's facials are pure therapy. My skin has never been clearer or more radiant. I'm a monthly devotee now."</p>
+          <p class="body-sm" style="font-weight:500">— Lauren B. · Signature Facial</p>
+        </div>
+        <div style="background:var(--beige-soft);padding:36px;border-left:3px solid var(--champagne)" class="reveal reveal-delay-1">
+          <div class="stars" style="margin-bottom:12px">★★★★★</div>
+          <p class="body-md" style="margin-bottom:16px;font-style:italic">"The anti-aging ritual is extraordinary. Friends keep asking what I've had 'done.' The answer is simply ÉLÉVÉ."</p>
+          <p class="body-sm" style="font-weight:500">— Catherine W. · Anti-Aging</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal Reviews -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Bridal Reviews</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="testimonial-card reveal" style="max-width:700px">
+        <div class="stars">★★★★★</div>
+        <p class="testimonial-text">"From the first consultation to the last pin in my hair on the wedding morning, every single interaction was perfection. The team at ÉLÉVÉ didn't just make me look beautiful — they made me feel cherished. My husband cried when he saw me. So did I."</p>
+        <div class="testimonial-author">Amanda & James Thornton<span>Complete Bridal Package · June 2024</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Stories -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:56px">
+        <span class="label">In Depth</span>
+        <h2 class="heading-lg">Client Stories</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="card-grid">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80" alt="Story 1"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Hair Journey</span></div>
+            <h3>From Damaged to Divine</h3>
+            <p>How a year-long partnership with Sophia restored one client's hair confidence after years of chemical damage.</p>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Story 2"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Bridal</span></div>
+            <h3>A SoHo Wedding Morning</h3>
+            <p>Behind the scenes of an intimate wedding day beauty experience at our Mercer Street atelier.</p>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Story 3"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Skincare</span></div>
+            <h3>The 90-Day Glow Challenge</h3>
+            <p>One client's documented journey through our comprehensive skincare program with remarkable results.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1522337094846-8a818192de1f?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">Write Your Own Story</h2>
+      <p>Join thousands of clients who have discovered their most beautiful selves.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 9: BLOG ==================== -->
+<div class="page" id="page-blog">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Insights & Inspiration</span>
+      <h1 class="heading-xl">Beauty Journal</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">Expert advice, seasonal trends, and the art of elevated living from our atelier.</p>
+    </div>
+  </section>
+
+  <!-- Featured Article -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="featured-article reveal">
+        <div class="featured-article-img"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=900&q=80" alt="Featured article"></div>
+        <div class="featured-article-body">
+          <div class="blog-meta"><span>Hair Care</span><span>March 2025</span></div>
+          <h2 class="heading-md" style="margin-bottom:16px">The Art of Low-Maintenance Color: Why Balayage Reigns Supreme</h2>
+          <p class="body-md" style="margin-bottom:28px">Master colorist Sophia Chen shares her philosophy on creating dimensional color that works with your lifestyle — not against it. Discover the techniques behind effortless, sun-kissed hair.</p>
+          <a href="#" class="btn btn-outline-gold btn-sm">Read Article</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Hair Care -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Hair Care</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Hair Care</span><span>Feb 2025</span></div>
+            <h3>5 Signs You're Ready for a Chop</h3>
+            <p>How to know when it's time for a transformative cut, and what to consider before you do.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Hair Care</span><span>Jan 2025</span></div>
+            <h3>Winter Hair Survival Guide</h3>
+            <p>Protect your strands from cold weather damage with our expert-approved routine.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Hair Care</span><span>Dec 2024</span></div>
+            <h3>Extension Care Essentials</h3>
+            <p>Everything you need to know about maintaining luxurious hair extensions at home.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skincare -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Skincare</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Skincare</span><span>Mar 2025</span></div>
+            <h3>The Layering Method for Radiant Skin</h3>
+            <p>Amélie Dubois explains the French approach to multi-step skincare that actually works.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Skincare</span><span>Feb 2025</span></div>
+            <h3>Acids vs. Retinoids: A Clear Guide</h3>
+            <p>Demystifying active ingredients so you can build a routine with confidence.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Skincare</span><span>Jan 2025</span></div>
+            <h3>Facial Frequency: How Often Is Ideal?</h3>
+            <p>Finding the perfect treatment cadence for your skin type and goals.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Makeup Tips -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Makeup Tips</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid" style="grid-template-columns:repeat(2,1fr)">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Makeup</span><span>Mar 2025</span></div>
+            <h3>The Perfect Natural Base</h3>
+            <p>Victoria's step-by-step guide to achieving that coveted 'your skin but better' finish.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1515688594390-b649af70d282?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Makeup</span><span>Feb 2025</span></div>
+            <h3>Evening Eyes in Five Minutes</h3>
+            <p>A streamlined technique for glamorous eyes when time is of the essence.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trends -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Beauty Trends</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1522338140262-f46f5913618a?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Trends</span><span>Mar 2025</span></div>
+            <h3>Spring 2025: The Colors to Know</h3>
+            <p>From soft apricot to deep espresso — the hair and makeup colors defining the season.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Trends</span><span>Feb 2025</span></div>
+            <h3>The Quiet Luxury Nail</h3>
+            <p>Why understated, impeccably executed nails are the ultimate status symbol.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Trends</span><span>Jan 2025</span></div>
+            <h3>Glass Skin Meets Clean Girl</h3>
+            <p>How two beauty movements merged into the defining aesthetic of the year.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bridal Beauty -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="reveal" style="margin-bottom:40px">
+        <span class="label">Category</span>
+        <h2 class="heading-md">Bridal Beauty</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="blog-grid" style="grid-template-columns:repeat(2,1fr)">
+        <div class="blog-card reveal">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Bridal</span><span>Mar 2025</span></div>
+            <h3>The 6-Month Bridal Beauty Timeline</h3>
+            <p>A month-by-month guide to preparing your hair, skin, and overall glow for the big day.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img"><img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=600&q=80" alt="Article"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Bridal</span><span>Feb 2025</span></div>
+            <h3>Choosing Your Bridal Makeup Style</h3>
+            <p>Natural, classic, or glamorous? How to find the look that feels most like you.</p>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:8px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Recent</span>
+        <h2 class="heading-lg">Latest Articles</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card reveal">
+          <div class="blog-card-img" style="height:200px"><img src="https://images.unsplash.com/photo-1522336576874-edd1c6c3c8c8?w=600&q=80" alt="Latest"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Hair</span><span>Mar 12</span></div>
+            <h3>Curtain Bangs: Are They Right for You?</h3>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:12px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-1">
+          <div class="blog-card-img" style="height:200px"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=600&q=80" alt="Latest"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Skin</span><span>Mar 8</span></div>
+            <h3>Pre-Event Facial Protocol</h3>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:12px">Read More</a>
+          </div>
+        </div>
+        <div class="blog-card reveal reveal-delay-2">
+          <div class="blog-card-img" style="height:200px"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=600&q=80" alt="Latest"></div>
+          <div class="blog-card-body">
+            <div class="blog-meta"><span>Nails</span><span>Mar 3</span></div>
+            <h3>Spring Nail Color Forecast</h3>
+            <a href="#" class="btn btn-outline-gold btn-sm" style="margin-top:12px">Read More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter + CTA -->
+  <section class="section bg-charcoal">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center">
+        <div class="reveal">
+          <span class="label" style="color:var(--champagne-light)">Stay Inspired</span>
+          <h2 class="heading-lg" style="color:var(--white)">Beauty Journal Newsletter</h2>
+          <div class="divider"></div>
+          <p style="color:rgba(255,253,249,0.65);margin-bottom:28px">Receive curated beauty insights, exclusive offers, and early access to seasonal treatments.</p>
+          <div class="footer-newsletter" style="display:flex;gap:0;max-width:400px">
+            <input type="email" placeholder="Your email address" style="margin-bottom:0;flex:1">
+            <button class="btn btn-gold btn-sm" style="border-radius:0;white-space:nowrap">Subscribe</button>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1" style="text-align:center">
+          <h3 class="heading-md" style="color:var(--white);margin-bottom:16px">Ready for Your Visit?</h3>
+          <p style="color:rgba(255,253,249,0.65);margin-bottom:28px">Experience the artistry firsthand.</p>
+          <a href="#" class="btn btn-gold" data-page="booking">Book Appointment</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 10: CONTACT ==================== -->
+<div class="page" id="page-contact">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1633681926022-84c23e8cb2d6?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Get in Touch</span>
+      <h1 class="heading-xl">Contact</h1>
+      <p style="margin:0;max-width:480px;margin-left:0">We would be delighted to hear from you. Reach out for appointments, inquiries, or simply to say hello.</p>
+    </div>
+  </section>
+
+  <!-- Contact Info -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="contact-cards reveal">
+        <div class="contact-card">
+          <div class="contact-card-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+          <h4>Visit Us</h4>
+          <p>12 Mercer Street<br>SoHo, New York, NY 10013</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+          <h4>Call Us</h4>
+          <p>+1 (212) 555-0180<br>Mon–Sat, during hours</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg></div>
+          <h4>Email Us</h4>
+          <p>hello@eleve.salon<br>We reply within 24 hours</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="asym-grid">
+        <div class="reveal">
+          <span class="label">Find Us</span>
+          <h2 class="heading-lg">Our Location</h2>
+          <div class="divider"></div>
+          <p class="body-md" style="margin-bottom:20px">Nestled on a quiet cobblestone street in the heart of SoHo, our atelier occupies a beautifully restored 19th-century loft. Look for the champagne-gold door and the discreet ÉLÉVÉ plaque.</p>
+          <p class="body-md" style="margin-bottom:12px"><strong>Nearest Subway:</strong> Prince St (N/R) · Spring St (6) · Canal St (A/C/E)</p>
+          <p class="body-md" style="margin-bottom:12px"><strong>Parking:</strong> Validated parking available at 55 Mercer Street garage</p>
+          <p class="body-md"><strong>Accessibility:</strong> Elevator access · Ground-floor treatments available</p>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d125?w=700&q=80" alt="Salon exterior" style="height:420px;width:100%;object-fit:cover;box-shadow:var(--shadow-lg)">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="section-sm bg-white" style="padding-bottom:0">
+    <div class="map-container">
+      <iframe src="https://maps.google.com/maps?q=SoHo%20New%20York&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen loading="lazy" title="ÉLÉVÉ Salon Location"></iframe>
+    </div>
+  </section>
+
+  <!-- Hours -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">When to Visit</span>
+        <h2 class="heading-lg">Opening Hours</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <table class="hours-table reveal">
+        <tr><td>Monday</td><td>Closed</td></tr>
+        <tr><td>Tuesday</td><td>9:00 AM – 7:00 PM</td></tr>
+        <tr><td>Wednesday</td><td>9:00 AM – 7:00 PM</td></tr>
+        <tr><td>Thursday</td><td>9:00 AM – 8:00 PM</td></tr>
+        <tr><td>Friday</td><td>9:00 AM – 8:00 PM</td></tr>
+        <tr><td>Saturday</td><td>9:00 AM – 6:00 PM</td></tr>
+        <tr><td>Sunday</td><td>10:00 AM – 5:00 PM</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:start">
+        <div class="reveal">
+          <span class="label">Write to Us</span>
+          <h2 class="heading-lg">Send a Message</h2>
+          <div class="divider"></div>
+          <p class="body-md">Whether you have a question about our services, want to discuss a bridal package, or simply wish to share feedback — we are here for you.</p>
+        </div>
+        <form class="reveal reveal-delay-1" id="contactForm" onsubmit="return handleContact(event)" style="background:var(--white);padding:48px;box-shadow:var(--shadow-md)">
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" required placeholder="Your first name"></div>
+            <div class="form-group"><label>Last Name</label><input type="text" required placeholder="Your last name"></div>
+          </div>
+          <div class="form-row">
+            <div class="form-group"><label>Email</label><input type="email" required placeholder="you@email.com"></div>
+            <div class="form-group"><label>Phone</label><input type="tel" placeholder="+1 (555) 000-0000"></div>
+          </div>
+          <div class="form-group">
+            <label>Subject</label>
+            <select required>
+              <option value="">Select a topic</option>
+              <option>Appointment Inquiry</option>
+              <option>Bridal Services</option>
+              <option>Partnership</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message</label><textarea required placeholder="How may we help you?"></textarea></div>
+          <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- WhatsApp / Phone -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Quick Booking</span>
+        <h2 class="heading-lg">WhatsApp & Phone Booking</h2>
+        <div class="divider divider-center"></div>
+        <p class="body-lg" style="max-width:500px;margin:0 auto">Prefer to book directly? Reach us via WhatsApp or phone for immediate assistance.</p>
+      </div>
+      <div style="display:flex;justify-content:center;gap:20px;flex-wrap:wrap" class="reveal">
+        <a href="tel:+12125550180" class="btn btn-primary btn-lg">Call +1 (212) 555-0180</a>
+        <a href="#" class="btn btn-outline btn-lg" onclick="alert('WhatsApp: +1 (212) 555-0180')">WhatsApp Booking</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section bg-beige">
+    <div class="container">
+      <div class="text-center reveal" style="margin-bottom:48px">
+        <span class="label">Common Questions</span>
+        <h2 class="heading-lg">FAQ</h2>
+        <div class="divider divider-center"></div>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-q">Do I need an appointment? <span>+</span></button>
+          <div class="faq-a">Yes, all services are by appointment only to ensure each guest receives our undivided attention. Walk-ins cannot be accommodated.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">What is your cancellation policy? <span>+</span></button>
+          <div class="faq-a">We kindly request 24 hours' notice for cancellations or rescheduling. Late cancellations (under 24 hours) and no-shows are subject to a 50% service fee.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Do you offer gift cards? <span>+</span></button>
+          <div class="faq-a">Yes, ÉLÉVÉ gift cards are available in any denomination and can be purchased in-salon or by contacting us. They make a truly luxurious gift.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">Is parking available? <span>+</span></button>
+          <div class="faq-a">Validated parking is available at the 55 Mercer Street garage, two blocks from our salon. Street parking in SoHo is limited.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta-section" style="background-image:url('https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1600&q=80')">
+    <div class="hero-overlay"></div>
+    <div class="cta-content reveal">
+      <h2 class="heading-lg">We Look Forward<br>to Welcoming You</h2>
+      <p>Your journey to elevated beauty begins with a single step.</p>
+      <a href="#" class="btn btn-gold btn-lg" data-page="booking">Book Your Appointment</a>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== PAGE 11: BOOKING ==================== -->
+<div class="page" id="page-booking">
+  <section class="page-hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1600&q=80');min-height:40vh">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="label">Reserve Your Time</span>
+      <h1 class="heading-xl">Book Appointment</h1>
+    </div>
+  </section>
+
+  <section class="section bg-ivory">
+    <div class="container">
+      <!-- Steps -->
+      <div class="booking-steps reveal">
+        <div class="booking-step active" data-step="1" id="bstep1">Service</div>
+        <div class="booking-step" data-step="2" id="bstep2">Specialist</div>
+        <div class="booking-step" data-step="3" id="bstep3">Date & Time</div>
+        <div class="booking-step" data-step="4" id="bstep4">Details</div>
+        <div class="booking-step" data-step="5" id="bstep5">Confirm</div>
+      </div>
+
+      <!-- Step 1: Select Service -->
+      <div class="booking-panel reveal" id="bookingStep1">
+        <h3 class="heading-sm" style="margin-bottom:28px;text-align:center">Select a Service</h3>
+        <div class="service-select-grid">
+          <div class="service-option" onclick="selectService(this,'Hair Styling','$120–180')">
+            <h4>Hair Styling</h4><p>Cut, blowout, event styling · from $75</p>
+          </div>
+          <div class="service-option" onclick="selectService(this,'Hair Coloring','$180–450')">
+            <h4>Hair Coloring</h4><p>Color, balayage, highlights · from $120</p>
+          </div>
+          <div class="service-option" onclick="selectService(this,'Facial Treatment','$160–220')">
+            <h4>Facial Treatment</h4><p>Signature, anti-aging, glow · from $140</p>
+          </div>
+          <div class="service-option" onclick="selectService(this,'Makeup','$95–250')">
+            <h4>Makeup</h4><p>Day, evening, bridal · from $95</p>
+          </div>
+          <div class="service-option" onclick="selectService(this,'Nails','$55–125')">
+            <h4>Nails</h4><p>Manicure, pedicure, art · from $55</p>
+          </div>
+          <div class="service-option" onclick="selectService(this,'Bridal Package','$550–1400')">
+            <h4>Bridal Package</h4><p>Complete bridal beauty · from $550</p>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:36px">
+          <button class="btn btn-primary" onclick="goBookingStep(2)" id="toStep2" disabled style="opacity:0.4">Continue</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Specialist -->
+      <div class="booking-panel" id="bookingStep2" style="display:none">
+        <h3 class="heading-sm" style="margin-bottom:28px;text-align:center">Select a Specialist</h3>
+        <div class="specialist-grid">
+          <div class="specialist-option" onclick="selectSpecialist(this,'Isabella Moreau')">
+            <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=200&q=80" alt="Isabella">
+            <h4>Isabella Moreau</h4><p>Creative Director</p>
+          </div>
+          <div class="specialist-option" onclick="selectSpecialist(this,'Sophia Chen')">
+            <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=200&q=80" alt="Sophia">
+            <h4>Sophia Chen</h4><p>Master Colorist</p>
+          </div>
+          <div class="specialist-option" onclick="selectSpecialist(this,'Amélie Dubois')">
+            <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=200&q=80" alt="Amélie">
+            <h4>Amélie Dubois</h4><p>Skin Specialist</p>
+          </div>
+          <div class="specialist-option" onclick="selectSpecialist(this,'Victoria Hayes')">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&q=80" alt="Victoria">
+            <h4>Victoria Hayes</h4><p>Bridal Artist</p>
+          </div>
+          <div class="specialist-option" onclick="selectSpecialist(this,'Any Available')">
+            <div style="width:72px;height:72px;border-radius:50%;background:var(--beige);margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--champagne-dark)">★</div>
+            <h4>Any Available</h4><p>First available specialist</p>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:36px;display:flex;gap:12px;justify-content:center">
+          <button class="btn btn-outline" onclick="goBookingStep(1)">Back</button>
+          <button class="btn btn-primary" onclick="goBookingStep(3)" id="toStep3" disabled style="opacity:0.4">Continue</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Date & Time -->
+      <div class="booking-panel" id="bookingStep3" style="display:none">
+        <h3 class="heading-sm" style="margin-bottom:28px;text-align:center">Select Date & Time</h3>
+        <div class="form-group">
+          <label>Preferred Date</label>
+          <input type="date" id="bookingDate" min="" onchange="enableTimes()">
+        </div>
+        <div class="form-group">
+          <label>Available Times</label>
+          <div class="time-slots" id="timeSlots">
+            <div class="time-slot" onclick="selectTime(this,'9:00 AM')">9:00 AM</div>
+            <div class="time-slot" onclick="selectTime(this,'10:00 AM')">10:00 AM</div>
+            <div class="time-slot" onclick="selectTime(this,'11:00 AM')">11:00 AM</div>
+            <div class="time-slot" onclick="selectTime(this,'12:00 PM')">12:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'1:00 PM')">1:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'2:00 PM')">2:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'3:00 PM')">3:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'4:00 PM')">4:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'5:00 PM')">5:00 PM</div>
+            <div class="time-slot disabled">6:00 PM</div>
+            <div class="time-slot" onclick="selectTime(this,'6:30 PM')">6:30 PM</div>
+            <div class="time-slot disabled">7:00 PM</div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:36px;display:flex;gap:12px;justify-content:center">
+          <button class="btn btn-outline" onclick="goBookingStep(2)">Back</button>
+          <button class="btn btn-primary" onclick="goBookingStep(4)" id="toStep4" disabled style="opacity:0.4">Continue</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Customer Details -->
+      <div class="booking-panel" id="bookingStep4" style="display:none">
+        <h3 class="heading-sm" style="margin-bottom:28px;text-align:center">Your Details</h3>
+        <div class="form-row">
+          <div class="form-group"><label>First Name</label><input type="text" id="bkFirst" required placeholder="First name"></div>
+          <div class="form-group"><label>Last Name</label><input type="text" id="bkLast" required placeholder="Last name"></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Email</label><input type="email" id="bkEmail" required placeholder="you@email.com"></div>
+          <div class="form-group"><label>Phone</label><input type="tel" id="bkPhone" required placeholder="+1 (555) 000-0000"></div>
+        </div>
+        <div class="form-group"><label>Special Requests (optional)</label><textarea id="bkNotes" placeholder="Allergies, preferences, or anything we should know..."></textarea></div>
+        <div style="text-align:center;margin-top:36px;display:flex;gap:12px;justify-content:center">
+          <button class="btn btn-outline" onclick="goBookingStep(3)">Back</button>
+          <button class="btn btn-primary" onclick="goBookingStep(5)">Review Booking</button>
+        </div>
+      </div>
+
+      <!-- Step 5: Summary & Confirm -->
+      <div class="booking-panel" id="bookingStep5" style="display:none">
+        <div class="confirm-box" id="summaryView">
+          <h3 class="heading-sm" style="margin-bottom:8px">Appointment Summary</h3>
+          <p class="body-sm" style="margin-bottom:24px">Please review your booking details</p>
+          <div class="summary-rows">
+            <div class="summary-row"><span class="label-s">Service</span><span class="value-s" id="sumService">—</span></div>
+            <div class="summary-row"><span class="label-s">Specialist</span><span class="value-s" id="sumSpecialist">—</span></div>
+            <div class="summary-row"><span class="label-s">Date</span><span class="value-s" id="sumDate">—</span></div>
+            <div class="summary-row"><span class="label-s">Time</span><span class="value-s" id="sumTime">—</span></div>
+            <div class="summary-row"><span class="label-s">Name</span><span class="value-s" id="sumName">—</span></div>
+            <div class="summary-row"><span class="label-s">Email</span><span class="value-s" id="sumEmail">—</span></div>
+            <div class="summary-row"><span class="label-s">Est. Price</span><span class="value-s" id="sumPrice">—</span></div>
+          </div>
+          <div style="display:flex;gap:12px;justify-content:center;margin-top:32px">
+            <button class="btn btn-outline" onclick="goBookingStep(4)">Back</button>
+            <button class="btn btn-gold btn-lg" onclick="confirmBooking()">Confirm Appointment</button>
+          </div>
+        </div>
+        <div class="confirm-box" id="confirmView" style="display:none">
+          <div class="confirm-icon">✓</div>
+          <h2 class="heading-md" style="margin-bottom:12px">Appointment Confirmed</h2>
+          <p class="body-md" style="margin-bottom:8px">Thank you for booking with ÉLÉVÉ.</p>
+          <p class="body-sm" style="margin-bottom:32px">A confirmation email has been sent with all the details. We look forward to welcoming you.</p>
+          <div class="summary-rows" id="finalSummary"></div>
+          <div style="margin-top:36px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+            <a href="#" class="btn btn-outline" data-page="home">Return Home</a>
+            <a href="tel:+12125550180" class="btn btn-primary">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo" data-page="home">ÉLÉ<span>VÉ</span></a>
+        <p>Where beauty meets elegance. A sanctuary of refined artistry in the heart of SoHo, New York.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12.017 0C5.396 0 .029 5.367.029 11.987c0 5.079 3.158 9.417 7.618 11.162-.105-.949-.199-2.403.041-3.439.219-.937 1.406-5.957 1.406-5.957s-.359-.72-.359-1.781c0-1.663.967-2.911 2.168-2.911 1.024 0 1.518.769 1.518 1.688 0 1.029-.653 2.567-.992 3.992-.285 1.193.6 2.165 1.775 2.165 2.128 0 3.768-2.245 3.768-5.487 0-2.861-2.063-4.869-5.008-4.869-3.41 0-5.409 2.562-5.409 5.199 0 1.033.394 2.143.889 2.741.099.12.112.225.085.345-.09.375-.293 1.199-.334 1.363-.053.225-.172.271-.401.165-1.495-.69-2.433-2.878-2.433-4.646 0-3.776 2.748-7.252 7.92-7.252 4.158 0 7.392 2.967 7.392 6.923 0 4.135-2.607 7.462-6.227 7.462-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.624 0 11.99-5.367 11.99-11.987C23.97 5.39 18.592.026 11.979.026L12.017 0z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h5>Quick Links</h5>
+        <ul class="footer-links">
+          <li><a href="#" data-page="home">Home</a></li>
+          <li><a href="#" data-page="about">About Us</a></li>
+          <li><a href="#" data-page="services">Services</a></li>
+          <li><a href="#" data-page="gallery">Gallery</a></li>
+          <li><a href="#" data-page="team">Our Team</a></li>
+          <li><a href="#" data-page="blog">Beauty Journal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Services</h5>
+        <ul class="footer-links">
+          <li><a href="#" data-page="services">Hair Styling</a></li>
+          <li><a href="#" data-page="services">Hair Coloring</a></li>
+          <li><a href="#" data-page="services">Facial Treatments</a></li>
+          <li><a href="#" data-page="services">Makeup Artistry</a></li>
+          <li><a href="#" data-page="services">Nail Couture</a></li>
+          <li><a href="#" data-page="services">Bridal Beauty</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p>12 Mercer Street, SoHo<br>New York, NY 10013</p>
+        <p>+1 (212) 555-0180</p>
+        <p>hello@eleve.salon</p>
+        <p style="margin-top:16px"><strong style="color:rgba(255,253,249,0.8)">Hours</strong><br>Tue–Wed 9AM–7PM<br>Thu–Fri 9AM–8PM<br>Sat 9AM–6PM · Sun 10AM–5PM</p>
+        <div class="footer-newsletter">
+          <h5 style="margin-top:24px">Newsletter</h5>
+          <input type="email" placeholder="Your email">
+          <button class="btn btn-gold btn-sm" style="width:100%;justify-content:center">Subscribe</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 ÉLÉVÉ Beauty Salon. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#" data-page="booking" class="btn btn-gold btn-sm">Book Appointment</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile Sticky CTA -->
+<div class="mobile-cta">
+  <a href="#" class="btn btn-gold" data-page="booking">Book Appointment</a>
+</div>
+
+<script>
+// Navigation
+const pages = document.querySelectorAll('.page');
+const navLinks = document.querySelectorAll('[data-page]');
+const header = document.getElementById('header');
+const mobileToggle = document.getElementById('mobileToggle');
+const mobileNav = document.getElementById('mobileNav');
+
+function navigateTo(pageId) {
+  pages.forEach(p => p.classList.remove('active'));
+  const target = document.getElementById('page-' + pageId);
+  if (target) {
+    target.classList.add('active');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    document.querySelectorAll('.nav-link').forEach(l => {
+      l.classList.toggle('active', l.getAttribute('data-page') === pageId);
+    });
+    mobileNav.classList.remove('open');
+    mobileToggle.classList.remove('open');
+    setTimeout(initReveals, 100);
+  }
+}
+
+navLinks.forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const page = link.getAttribute('data-page');
+    if (page) navigateTo(page);
+  });
+});
+
+mobileToggle.addEventListener('click', () => {
+  mobileToggle.classList.toggle('open');
+  mobileNav.classList.toggle('open');
+});
+
+// Header scroll
+window.addEventListener('scroll', () => {
+  header.classList.toggle('scrolled', window.scrollY > 40);
+});
+
+// Reveal animations
+function initReveals() {
+  const reveals = document.querySelectorAll('.page.active .reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  reveals.forEach(r => {
+    r.classList.remove('visible');
+    observer.observe(r);
+  });
+}
+initReveals();
+
+// Testimonials slider
+let currentSlide = 0;
+const track = document.getElementById('testimonialTrack');
+const dots = document.querySelectorAll('#testimonialDots .slider-dot');
+function goToSlide(n) {
+  currentSlide = n;
+  if (track) track.style.transform = `translateX(-${n * 100}%)`;
+  dots.forEach((d, i) => d.classList.toggle('active', i === n));
+}
+dots.forEach(d => d.addEventListener('click', () => goToSlide(+d.dataset.slide)));
+setInterval(() => goToSlide((currentSlide + 1) % 3), 6000);
+
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const wasOpen = item.classList.contains('open');
+    item.parentElement.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  });
+});
+
+// Gallery filters
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat = btn.dataset.gallery;
+    document.querySelectorAll('#galleryMasonry .masonry-item').forEach(item => {
+      item.style.display = (cat === 'all' || item.dataset.cat === cat) ? '' : 'none';
+    });
+  });
+});
+
+// BA tabs
+document.querySelectorAll('.ba-tab').forEach(tab => {
+  tab.addEventListener('click', () => {
+    document.querySelectorAll('.ba-tab').forEach(t => t.classList.remove('active'));
+    tab.classList.add('active');
+  });
+});
+
+// Contact form
+function handleContact(e) {
+  e.preventDefault();
+  alert('Thank you for your message. We will be in touch within 24 hours.');
+  e.target.reset();
+  return false;
+}
+
+// Booking system
+const bookingData = { service: '', price: '', specialist: '', date: '', time: '', first: '', last: '', email: '', phone: '' };
+
+function selectService(el, name, price) {
+  document.querySelectorAll('.service-option').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+  bookingData.service = name;
+  bookingData.price = price;
+  const btn = document.getElementById('toStep2');
+  btn.disabled = false;
+  btn.style.opacity = '1';
+}
+
+function selectSpecialist(el, name) {
+  document.querySelectorAll('.specialist-option').forEach(o => o.classList.remove('selected'));
+  el.classList.add('selected');
+  bookingData.specialist = name;
+  const btn = document.getElementById('toStep3');
+  btn.disabled = false;
+  btn.style.opacity = '1';
+}
+
+function selectTime(el, time) {
+  document.querySelectorAll('.time-slot').forEach(s => s.classList.remove('selected'));
+  el.classList.add('selected');
+  bookingData.time = time;
+  const btn = document.getElementById('toStep4');
+  btn.disabled = false;
+  btn.style.opacity = '1';
+}
+
+function enableTimes() {
+  bookingData.date = document.getElementById('bookingDate').value;
+}
+
+// Set min date to tomorrow
+(function() {
+  const d = new Date();
+  d.setDate(d.getDate() + 1);
+  const dateInput = document.getElementById('bookingDate');
+  if (dateInput) dateInput.min = d.toISOString().split('T')[0];
+})();
+
+function goBookingStep(n) {
+  for (let i = 1; i <= 5; i++) {
+    const panel = document.getElementById('bookingStep' + i);
+    const step = document.getElementById('bstep' + i);
+    if (panel) panel.style.display = i === n ? 'block' : 'none';
+    if (step) {
+      step.classList.remove('active', 'done');
+      if (i < n) step.classList.add('done');
+      if (i === n) step.classList.add('active');
+    }
+  }
+  if (n === 5) {
+    bookingData.first = document.getElementById('bkFirst')?.value || '';
+    bookingData.last = document.getElementById('bkLast')?.value || '';
+    bookingData.email = document.getElementById('bkEmail')?.value || '';
+    bookingData.phone = document.getElementById('bkPhone')?.value || '';
+    document.getElementById('sumService').textContent = bookingData.service;
+    document.getElementById('sumSpecialist').textContent = bookingData.specialist;
+    document.getElementById('sumDate').textContent = bookingData.date || '—';
+    document.getElementById('sumTime').textContent = bookingData.time;
+    document.getElementById('sumName').textContent = bookingData.first + ' ' + bookingData.last;
+    document.getElementById('sumEmail').textContent = bookingData.email;
+    document.getElementById('sumPrice').textContent = bookingData.price;
+    document.getElementById('summaryView').style.display = 'block';
+    document.getElementById('confirmView').style.display = 'none';
+  }
+  window.scrollTo({ top: 200, behavior: 'smooth' });
+}
+
+function confirmBooking() {
+  document.getElementById('summaryView').style.display = 'none';
+  document.getElementById('confirmView').style.display = 'block';
+  document.getElementById('finalSummary').innerHTML = `
+    <div class="summary-row"><span class="label-s">Service</span><span class="value-s">${bookingData.service}</span></div>
+    <div class="summary-row"><span class="label-s">Specialist</span><span class="value-s">${bookingData.specialist}</span></div>
+    <div class="summary-row"><span class="label-s">Date</span><span class="value-s">${bookingData.date}</span></div>
+    <div class="summary-row"><span class="label-s">Time</span><span class="value-s">${bookingData.time}</span></div>
+  `;
+  // Mark step 5 done
+  document.getElementById('bstep5').classList.add('done');
+}
+</script>
+</body>
+</html>
